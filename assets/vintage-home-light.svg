@@ -1,0 +1,305 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="vSkyL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E4D4BE"/>
+      <stop offset="28%" stop-color="#F0E6D5"/>
+      <stop offset="68%" stop-color="#F6EFE1"/>
+      <stop offset="100%" stop-color="#F6EFE1"/>
+    </linearGradient>
+
+    <radialGradient id="bRedL" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#E57378"/>
+      <stop offset="46%" stop-color="#9E2B32"/>
+      <stop offset="100%" stop-color="#59151A"/>
+    </radialGradient>
+    <radialGradient id="bGoldL" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFF0BC"/>
+      <stop offset="50%" stop-color="#CE943B"/>
+      <stop offset="100%" stop-color="#784E15"/>
+    </radialGradient>
+    <radialGradient id="bGreenL" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#65AA8B"/>
+      <stop offset="50%" stop-color="#1E5A43"/>
+      <stop offset="100%" stop-color="#0E3023"/>
+    </radialGradient>
+    <radialGradient id="vGoldGlowL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF0B0" stop-opacity="1"/>
+      <stop offset="38%" stop-color="#E5A23E" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#E5A23E" stop-opacity="0"/>
+    </radialGradient>
+
+    <g id="vFlakeL" stroke="#D9A852" stroke-width="1.2" stroke-linecap="round">
+      <line x1="0" y1="-8" x2="0" y2="8"/><line x1="-6.9" y1="-4" x2="6.9" y2="4"/><line x1="-6.9" y1="4" x2="6.9" y2="-4"/>
+      <circle cx="0" cy="0" r="2.2" fill="#FFF4CC"/>
+    </g>
+    <filter id="vSmokeL" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <style>
+    .orn-1 { transform-box: fill-box; transform-origin: top center; animation: ornRock 8.5s ease-in-out infinite; }
+    .orn-2 { transform-box: fill-box; transform-origin: top center; animation: ornRock 10.5s ease-in-out infinite -3.2s; }
+    .orn-3 { transform-box: fill-box; transform-origin: top center; animation: ornRock 9.5s ease-in-out infinite -6s; }
+    .big-star-spin { transform-box: fill-box; transform-origin: center; animation: slowSpin 32s linear infinite; }
+    .big-star-pulse { transform-box: fill-box; transform-origin: center; animation: stPulse 4.2s ease-in-out infinite; }
+    .twk { transform-box: fill-box; transform-origin: center; animation: stPulse 3.6s ease-in-out infinite; }
+    .fest-a { animation: festBlink 3s ease-in-out infinite; }
+    .fest-b { animation: festBlink 3s ease-in-out infinite -1.5s; }
+    .smoke { animation: smokeFloat 11s ease-out infinite; }
+    .snow { animation: snowDrop linear infinite; }
+    .gold-dust { animation: dustDrop linear infinite; }
+
+    @keyframes ornRock {
+      0%, 100% { transform: rotate(-2.4deg); }
+      50% { transform: rotate(2.4deg); }
+    }
+    @keyframes slowSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes stPulse {
+      0%, 100% { opacity: 0.62; transform: scale(0.92); }
+      50% { opacity: 1; transform: scale(1.14); }
+    }
+    @keyframes festBlink {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes smokeFloat {
+      0% { transform: translate(0px, 0px) scale(0.7); opacity: 0; }
+      22% { opacity: 0.56; }
+      100% { transform: translate(28px, -68px) scale(1.7); opacity: 0; }
+    }
+    @keyframes snowDrop {
+      0% { transform: translate(0px, -20px); opacity: 0; }
+      14% { opacity: 0.94; }
+      74% { opacity: 0.52; }
+      100% { transform: translate(-58px, 560px); opacity: 0; }
+    }
+    @keyframes dustDrop {
+      0% { transform: translate(0px, -16px) rotate(0deg); opacity: 0; }
+      18% { opacity: 0.82; }
+      76% { opacity: 0.42; }
+      100% { transform: translate(42px, 520px) rotate(180deg); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .orn-1, .orn-2, .orn-3, .big-star-spin, .big-star-pulse, .twk, .fest-a, .fest-b, .smoke, .snow, .gold-dust {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <rect width="1600" height="900" fill="url(#vSkyL)"/>
+
+  <!-- 维多利亚精装书华丽巴洛克烫金边框与角花 -->
+  <g fill="none" stroke="#B58336" opacity="0.62">
+    <path d="M36 22 L1564 22" stroke-width="1.8"/>
+    <path d="M48 30 L1552 30" stroke-width="0.9" stroke-dasharray="8 4"/>
+    <path d="M60 36 Q800 50 1540 36" stroke-width="0.7" opacity="0.6"/>
+    <!-- 左右巴洛克卷草角花 -->
+    <path d="M36 22 L36 120 M36 22 C66 22, 82 38, 66 56 C52 68, 36 56, 48 44 C56 36, 66 44, 60 52" stroke-width="1.5"/>
+    <path d="M1564 22 L1564 120 M1564 22 C1534 22, 1518 38, 1534 56 C1548 68, 1564 56, 1552 44 C1544 36, 1534 44, 1540 52" stroke-width="1.5"/>
+    <!-- 顶部正中菱形纹章 -->
+    <path d="M760 22 L800 10 L840 22 L800 34 Z" fill="#F6EFE1" stroke="#B58336" stroke-width="1.3"/>
+    <circle cx="800" cy="22" r="3.5" fill="#9E2B32"/>
+  </g>
+
+  <!-- 中央十二芒维多利亚伯利恒大星（双层旋转光环 + 柔和神圣光芒） -->
+  <g transform="translate(800, 102)">
+    <circle class="big-star-pulse" cx="0" cy="0" r="56" fill="url(#vGoldGlowL)" opacity="0.72"/>
+    <circle cx="0" cy="0" r="30" fill="none" stroke="#C9923E" stroke-width="0.9" stroke-dasharray="3 4" opacity="0.72"/>
+    <g class="big-star-spin">
+      <path d="M0 -34 L4.2 -5.5 L32 0 L4.2 5.5 L0 34 L-4.2 5.5 L-32 0 L-4.2 -5.5 Z" fill="#C98E34"/>
+      <path d="M0 -24 L3.2 -3.8 L24 0 L3.2 3.8 L0 24 L-3.2 3.8 L-24 0 L-3.2 -3.8 Z" fill="#E8B85C" transform="rotate(30)"/>
+      <path d="M0 -24 L3.2 -3.8 L24 0 L3.2 3.8 L0 24 L-3.2 3.8 L-24 0 L-3.2 -3.8 Z" fill="#E8B85C" transform="rotate(60)"/>
+      <circle cx="0" cy="0" r="6" fill="#FFF7D6" stroke="#B57E28" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- 满天闪烁烫金星芒 -->
+  <g fill="#C98F36">
+    <path class="twk" d="M475 74 L477.5 84 L487.5 86.5 L477.5 89 L475 99 L472.5 89 L462.5 86.5 L472.5 84 Z" style="animation-delay: -0.4s;"/>
+    <path class="twk" d="M620 116 L622 124 L630 126 L622 128 L620 136 L618 128 L610 126 L618 124 Z" style="animation-delay: -1.8s;"/>
+    <path class="twk" d="M980 116 L982 124 L990 126 L982 128 L980 136 L978 128 L970 126 L978 124 Z" style="animation-delay: -2.6s;"/>
+    <path class="twk" d="M1125 74 L1127.5 84 L1137.5 86.5 L1127.5 89 L1125 99 L1122.5 89 L1112.5 86.5 L1122.5 84 Z" style="animation-delay: -1.2s;"/>
+  </g>
+
+  <!-- 7 枚错落垂挂的精雕维多利亚圣诞彩球与雪花水晶吊饰（各自错峰轻摆） -->
+  <!-- 左 1：大酒红菱格烫金彩球 + 蝴蝶结 -->
+  <g class="orn-1" transform="translate(170, 24)">
+    <line x1="0" y1="0" x2="0" y2="108" stroke="#B58336" stroke-width="1.4"/>
+    <path d="M0 102 C-12 92, -18 102, -10 108 L0 104 L10 108 C18 102, 12 92, 0 102 Z" fill="#C98F36"/>
+    <rect x="-7" y="104" width="14" height="8" rx="1.5" fill="#D9A348" stroke="#7A4E14" stroke-width="0.8"/>
+    <circle cx="0" cy="140" r="30" fill="url(#bRedL)" stroke="#661920" stroke-width="1"/>
+    <!-- 烫金菱格纹与星点 -->
+    <path d="M-28 134 L-14 146 L0 134 L14 146 L28 134 M-28 146 L-14 134 L0 146 L14 134 L28 146" fill="none" stroke="#F8D88E" stroke-width="1.1" opacity="0.82"/>
+    <path d="M-29 128 Q0 122 29 128 M-27 152 Q0 158 27 152" fill="none" stroke="#FCE6A8" stroke-width="1.2" opacity="0.75"/>
+    <ellipse cx="-10" cy="126" rx="5.5" ry="3" fill="#FFFFFF" opacity="0.42" transform="rotate(-25 -10 126)"/>
+  </g>
+  <!-- 左 2：松绿雕花竖纹彩球 -->
+  <g class="orn-2" transform="translate(268, 24)">
+    <line x1="0" y1="0" x2="0" y2="62" stroke="#B58336" stroke-width="1.2"/>
+    <rect x="-5.5" y="59" width="11" height="6.5" rx="1.2" fill="#D9A348"/>
+    <circle cx="0" cy="86" r="21" fill="url(#bGreenL)" stroke="#103627" stroke-width="0.9"/>
+    <path d="M0 65 Q-10 86 0 107 M0 65 Q10 86 0 107 M-21 86 L21 86" fill="none" stroke="#F6D585" stroke-width="1" opacity="0.78"/>
+    <ellipse cx="-7" cy="77" rx="3.8" ry="2.2" fill="#FFFFFF" opacity="0.4" transform="rotate(-25 -7 77)"/>
+  </g>
+  <!-- 左 3：金色雪花吊饰 -->
+  <g class="orn-3" transform="translate(352, 24)">
+    <line x1="0" y1="0" x2="0" y2="96" stroke="#B58336" stroke-width="1"/>
+    <use href="#vFlakeL" transform="translate(0, 108) scale(1.6)"/>
+  </g>
+  <!-- 中左 / 中右：垂挂小金球 -->
+  <g class="orn-2" transform="translate(565, 30)">
+    <line x1="0" y1="0" x2="0" y2="42" stroke="#B58336" stroke-width="1"/>
+    <circle cx="0" cy="54" r="12" fill="url(#bGoldL)"/>
+  </g>
+  <g class="orn-1" transform="translate(1035, 30)">
+    <line x1="0" y1="0" x2="0" y2="42" stroke="#B58336" stroke-width="1"/>
+    <circle cx="0" cy="54" r="12" fill="url(#bGoldL)"/>
+  </g>
+  <!-- 右 3：金色雪花吊饰 -->
+  <g class="orn-3" transform="translate(1248, 24)">
+    <line x1="0" y1="0" x2="0" y2="96" stroke="#B58336" stroke-width="1"/>
+    <use href="#vFlakeL" transform="translate(0, 108) scale(1.6)"/>
+  </g>
+  <!-- 右 2：烫金星纹彩球 -->
+  <g class="orn-1" transform="translate(1332, 24)">
+    <line x1="0" y1="0" x2="0" y2="62" stroke="#B58336" stroke-width="1.2"/>
+    <rect x="-5.5" y="59" width="11" height="6.5" rx="1.2" fill="#D9A348"/>
+    <circle cx="0" cy="86" r="21" fill="url(#bGoldL)" stroke="#7D5218" stroke-width="0.9"/>
+    <path d="M0 74 L2.4 83 L11 86 L2.4 89 L0 98 L-2.4 89 L-11 86 L-2.4 83 Z" fill="#FFF7D6" opacity="0.88"/>
+    <ellipse cx="-7" cy="77" rx="3.8" ry="2.2" fill="#FFFFFF" opacity="0.46" transform="rotate(-25 -7 77)"/>
+  </g>
+  <!-- 右 1：大松绿金丝彩球 -->
+  <g class="orn-2" transform="translate(1430, 24)">
+    <line x1="0" y1="0" x2="0" y2="110" stroke="#B58336" stroke-width="1.4"/>
+    <path d="M0 104 C-12 94, -18 104, -10 110 L0 106 L10 110 C18 104, 12 94, 0 104 Z" fill="#A83238"/>
+    <rect x="-7" y="106" width="14" height="8" rx="1.5" fill="#D9A348" stroke="#7A4E14" stroke-width="0.8"/>
+    <circle cx="0" cy="142" r="30" fill="url(#bGreenL)" stroke="#103627" stroke-width="1"/>
+    <path d="M-28 136 L-14 148 L0 136 L14 148 L28 136 M-28 148 L-14 136 L0 148 L14 136 L28 148" fill="none" stroke="#F8D88E" stroke-width="1.1" opacity="0.82"/>
+    <path d="M-29 130 Q0 124 29 130 M-27 154 Q0 160 27 154" fill="none" stroke="#FCE6A8" stroke-width="1.2" opacity="0.75"/>
+    <ellipse cx="-10" cy="128" rx="5.5" ry="3" fill="#FFFFFF" opacity="0.38" transform="rotate(-25 -10 128)"/>
+  </g>
+
+  <!-- 盛大维多利亚圣诞老城全景（左侧哥特双塔大教堂 + 右侧欧式老街与巨型广场圣诞树） -->
+  <g opacity="0.92">
+    <!-- 左侧：宏伟哥特双塔大教堂与黄金大钟楼 -->
+    <g transform="translate(55, 250)">
+      <path d="M-75 200 Q115 110 355 178 T620 200 Z" fill="#D6C6AC" opacity="0.58"/>
+      <!-- 教堂主殿与玫瑰花窗 -->
+      <rect x="64" y="96" width="104" height="94" fill="#632328" stroke="#3D1316" stroke-width="1.1"/>
+      <polygon points="60,98 116,58 172,98" fill="#7D2E34" stroke="#FFFFFF" stroke-width="2"/>
+      <!-- 精致彩色玫瑰花窗 -->
+      <circle cx="116" cy="122" r="16" fill="#FFD678" stroke="#B58336" stroke-width="1.8"/>
+      <path d="M116 106 L116 138 M100 122 L132 122 M105 111 L127 133 M105 133 L127 111" stroke="#6E2428" stroke-width="1"/>
+      <circle cx="116" cy="122" r="5" fill="#C43B42"/>
+      <!-- 教堂暖光大拱门 -->
+      <path d="M100 190 L100 156 Q116 140 132 156 L132 190 Z" fill="#FFE094" stroke="#3D1316" stroke-width="1.2"/>
+
+      <!-- 左塔尖钟楼 -->
+      <path d="M36 190 L36 62 L56 6 L76 62 L76 190 Z" fill="#782B31" stroke="#421418" stroke-width="1.1"/>
+      <path d="M32 64 L56 4 L80 64" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+      <line x1="56" y1="4" x2="56" y2="-10" stroke="#B58336" stroke-width="1.8"/><line x1="50" y1="-4" x2="62" y2="-4" stroke="#B58336" stroke-width="1.5"/>
+      <circle cx="56" cy="84" r="12" fill="#FFF8E8" stroke="#C9923E" stroke-width="1.8"/>
+      <path d="M56 84 L56 76 M56 84 L62 84" stroke="#3B231C" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M48 142 L48 118 Q56 108 64 118 L64 142 Z" fill="#FFD678"/>
+
+      <!-- 右塔尖钟楼 -->
+      <path d="M156 190 L156 62 L176 6 L196 62 L196 190 Z" fill="#782B31" stroke="#421418" stroke-width="1.1"/>
+      <path d="M152 64 L176 4 L200 64" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+      <line x1="176" y1="4" x2="176" y2="-10" stroke="#B58336" stroke-width="1.8"/><line x1="170" y1="-4" x2="182" y2="-4" stroke="#B58336" stroke-width="1.5"/>
+      <path d="M168 102 L168 82 Q176 74 184 82 L184 102 Z" fill="#FFD678"/>
+      <path d="M168 142 L168 118 Q176 108 184 118 L184 142 Z" fill="#F8C662"/>
+
+      <!-- 紧邻的松绿与酒红欧式木筋尖顶屋群 + 暖光橱窗 -->
+      <path d="M200 190 L200 120 L238 90 L276 120 L276 190 Z" fill="#1F5642" stroke="#113426" stroke-width="1"/>
+      <path d="M194 122 L238 88 L282 122" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+      <rect x="216" y="130" width="16" height="18" rx="1" fill="#FFD980"/><rect x="244" y="130" width="16" height="18" rx="1" fill="#F8C868"/>
+      <path d="M214 190 L214 162 Q238 152 262 162 L262 190 Z" fill="#FFE094" opacity="0.88"/>
+
+      <path d="M278 190 L278 134 L312 108 L346 134 L346 190 Z" fill="#8C363A" stroke="#4F1B1D" stroke-width="1"/>
+      <path d="M272 136 L312 106 L352 136" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+      <rect x="324" y="110" width="10" height="20" fill="#593B32"/>
+      <g filter="url(#vSmokeL)" fill="#FFFFFF">
+        <circle class="smoke" cx="329" cy="106" r="7" style="animation-delay: 0s;"/>
+        <circle class="smoke" cx="331" cy="104" r="9" style="animation-delay: -5.5s;"/>
+      </g>
+      <circle cx="312" cy="158" r="24" fill="url(#vGoldGlowL)" opacity="0.58"/>
+      <path d="M298 176 L298 152 Q312 142 326 152 L326 176 Z" fill="#FFDC86"/>
+
+      <!-- 维多利亚双头暖光铸铁街灯 -->
+      <g transform="translate(372, 134)">
+        <line x1="0" y1="0" x2="0" y2="56" stroke="#362824" stroke-width="2.4"/>
+        <path d="M-12 4 Q0 -4 12 4" fill="none" stroke="#362824" stroke-width="1.8"/>
+        <circle class="fest-a" cx="-12" cy="8" r="14" fill="url(#vGoldGlowL)"/><circle cx="-12" cy="8" r="3" fill="#FFF4C2"/>
+        <circle class="fest-b" cx="12" cy="8" r="14" fill="url(#vGoldGlowL)"/><circle cx="12" cy="8" r="3" fill="#FFF4C2"/>
+      </g>
+    </g>
+
+    <!-- 右侧：盛大广场圣诞树 + 跨街节日彩灯 + 维多利亚圣诞市集屋群 -->
+    <g transform="translate(1070, 254)">
+      <path d="M-90 196 Q150 108 380 166 L560 196 Z" fill="#D6C6AC" opacity="0.58"/>
+      <!-- 跨街温暖灯串连接大树与书店 -->
+      <path d="M135 90 Q192 128 248 92" fill="none" stroke="#B58336" stroke-width="1.2"/>
+      <g class="fest-a"><circle cx="164" cy="108" r="3.4" fill="#FFE088"/><circle cx="220" cy="108" r="3.4" fill="#FFE088"/></g>
+      <g class="fest-b"><circle cx="192" cy="114" r="3.6" fill="#C93B42"/></g>
+
+      <!-- 广场巨型复古圣诞树 + 礼盒 -->
+      <g transform="translate(116, 14)">
+        <path d="M0 16 L-28 60 L-14 58 L-44 98 L-24 94 L-58 134 L-34 130 L-68 172 L68 172 L34 130 L58 134 L24 94 L44 98 L14 58 L28 60 Z"
+              fill="#1C5842" stroke="#0F3326" stroke-width="1.1"/>
+        <path fill="none" stroke="#F4CA74" stroke-width="1.8"
+              d="M-20 56 Q2 68 24 56 M-34 92 Q0 108 36 92 M-48 128 Q2 146 50 128 M-58 162 Q0 176 60 162"/>
+        <circle class="big-star-pulse" cx="0" cy="10" r="22" fill="url(#vGoldGlowL)"/>
+        <path d="M0 -3 L3 6 L12 6.5 L5 12 L7.5 21 L0 16 L-7.5 21 L-5 12 L-12 6.5 L-3 6 Z" fill="#E5A636"/>
+        <g class="fest-a">
+          <circle cx="-12" cy="58" r="3.2" fill="#FFF0AE"/><circle cx="16" cy="92" r="3.4" fill="#FFF0AE"/>
+          <circle cx="-26" cy="130" r="3.4" fill="#FFF0AE"/><circle cx="24" cy="162" r="3.4" fill="#FFF0AE"/>
+        </g>
+        <g class="fest-b">
+          <circle cx="10" cy="54" r="3.6" fill="#C4383E"/><circle cx="-18" cy="94" r="3.8" fill="#C4383E"/>
+          <circle cx="22" cy="128" r="3.8" fill="#C4383E"/><circle cx="-18" cy="160" r="3.8" fill="#C4383E"/>
+        </g>
+        <!-- 树下礼盒 -->
+        <rect x="-40" y="162" width="22" height="16" rx="1.5" fill="#B53238" stroke="#F8D88E" stroke-width="0.8"/>
+        <line x1="-29" y1="162" x2="-29" y2="178" stroke="#F8D88E" stroke-width="2"/>
+        <rect x="18" y="164" width="24" height="14" rx="1.5" fill="#D49838" stroke="#FFF2C2" stroke-width="0.8"/>
+        <line x1="30" y1="164" x2="30" y2="178" stroke="#9E2B32" stroke-width="2"/>
+      </g>
+
+      <!-- 右侧双栋维多利亚圣诞书店与糖果屋 -->
+      <path d="M236 186 L236 100 L284 64 L332 100 L332 186 Z" fill="#7D2C32" stroke="#47161A" stroke-width="1.1"/>
+      <path d="M228 102 L284 60 L340 102" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+      <rect x="304" y="64" width="12" height="24" fill="#543830"/>
+      <circle cx="284" cy="138" r="32" fill="url(#vGoldGlowL)" opacity="0.58"/>
+      <!-- 复古圆拱大橱窗与红白遮阳篷 -->
+      <path d="M252 122 L316 122 L322 132 L246 132 Z" fill="#B83539"/>
+      <path d="M262 122 L262 132 M276 122 L276 132 M292 122 L292 132 M306 122 L306 132" stroke="#FFF8EC" stroke-width="3.5"/>
+      <rect x="254" y="132" width="60" height="36" rx="1.5" fill="#FFE08E" stroke="#47161A" stroke-width="1"/>
+      <path stroke="#78461C" stroke-width="0.9" d="M274 132 L274 168 M294 132 L294 168 M254 150 L314 150"/>
+
+      <path d="M334 186 L334 118 L374 88 L414 118 L414 186 Z" fill="#215944" stroke="#113426" stroke-width="1"/>
+      <path d="M328 120 L374 86 L420 120" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+      <rect x="352" y="130" width="18" height="22" rx="1" fill="#FFD980"/>
+      <rect x="378" y="130" width="18" height="22" rx="1" fill="#F8C868"/>
+    </g>
+
+    <!-- 柔和雪原前景 -->
+    <path d="M-20 436 Q400 416 800 436 T1620 428 L1620 600 L-20 600 Z" fill="#FBF7EE" opacity="0.92"/>
+  </g>
+
+  <!-- 飘雪与金色星尘齐落 -->
+  <g>
+    <circle class="snow" cx="180" cy="10" r="2.8" fill="#FFFFFF" style="animation-duration: 15s; animation-delay: -2s;"/>
+    <circle class="snow" cx="420" cy="10" r="2.2" fill="#FFFFFF" style="animation-duration: 19s; animation-delay: -8s;"/>
+    <circle class="snow" cx="660" cy="10" r="3" fill="#FFFFFF" style="animation-duration: 14s; animation-delay: -5s;"/>
+    <circle class="snow" cx="900" cy="10" r="2.1" fill="#FFFFFF" style="animation-duration: 21s; animation-delay: -12s;"/>
+    <circle class="snow" cx="1140" cy="10" r="2.7" fill="#FFFFFF" style="animation-duration: 17s; animation-delay: -7s;"/>
+    <circle class="snow" cx="1380" cy="10" r="2.5" fill="#FFFFFF" style="animation-duration: 20s; animation-delay: -15s;"/>
+    <circle class="gold-dust" cx="310" cy="10" r="2.2" fill="#DFAA48" style="animation-duration: 18s; animation-delay: -3s;"/>
+    <circle class="gold-dust" cx="760" cy="10" r="2.4" fill="#E8B85C" style="animation-duration: 16s; animation-delay: -9s;"/>
+    <circle class="gold-dust" cx="1220" cy="10" r="2.2" fill="#DFAA48" style="animation-duration: 20s; animation-delay: -13s;"/>
+  </g>
+</svg>

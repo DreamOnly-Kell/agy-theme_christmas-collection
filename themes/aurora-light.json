@@ -1,0 +1,57 @@
+{
+  "id": "aurora-light",
+  "label": "圣诞 · 极光雪夜",
+  "mode": "light",
+  "seeds": {
+    "background": "#EFF5F8",
+    "foreground": "#142434",
+    "primary": "#14666B",
+    "primaryForeground": "#F5FAFC",
+    "codeForeground": "#115868",
+    "sidebar": "#E2ECF2",
+    "sidebarStrong": "#D6E4EC",
+    "card": "#F9FCFE",
+    "cardStrong": "#FFFFFF",
+    "homeGlow": "#45B59A38",
+    "border": "#14666B2C",
+    "borderStrong": "#14666B4C",
+    "cardBorder": "#14666B22",
+    "cardBorderStrong": "#14666B42",
+    "link": "#176186",
+    "success": "#1C6B52",
+    "warning": "#9B6014",
+    "error": "#AC3846"
+  },
+  "syntax": {
+    "comment": "#536E7E",
+    "punctuation": "#466070",
+    "property": "#184E68",
+    "deleted": "#AC3846",
+    "inserted": "#1C6B52",
+    "tag": "#146273",
+    "constant": "#9E4250",
+    "number": "#9E4250",
+    "string": "#1B6B56",
+    "attrName": "#8F5A18",
+    "builtin": "#2B4F82",
+    "operator": "#3B5A6E",
+    "variable": "#15364C",
+    "attrValue": "#1B6B56",
+    "keyword": "#135570",
+    "function": "#1A6B78",
+    "className": "#2B4D80",
+    "regex": "#8A3C58"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/aurora-home-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/aurora-chat-light.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="acLightBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4E8F2"/>
+      <stop offset="22%" stop-color="#EFF5F8"/>
+      <stop offset="80%" stop-color="#EFF5F8"/>
+      <stop offset="100%" stop-color="#D8EAF3"/>
+    </linearGradient>
+    <linearGradient id="acAurL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22B892" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#22B892" stop-opacity="0.22"/>
+      <stop offset="64%" stop-color="#38A2CC" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7B72DE" stop-opacity="0"/>
+    </linearGradient>
+    <g id="acFlakeL" stroke="#6CA6BD" stroke-width="1.2" stroke-linecap="round">
+      <line x1="0" y1="-6" x2="0" y2="6"/><line x1="-5.2" y1="-3" x2="5.2" y2="3"/><line x1="-5.2" y1="3" x2="5.2" y2="-3"/>
+    </g>
+    <filter id="acBlurL" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+  <style>
+    .ac-wave { animation: acWave 22s ease-in-out infinite; }
+    .ac-twk { transform-box: fill-box; transform-origin: center; animation: acTwk 4s ease-in-out infinite; }
+    .ac-flake { animation: acFlakeFall linear infinite; }
+    @keyframes acWave {
+      0%, 100% { transform: translateX(-40px); opacity: 0.72; }
+      50% { transform: translateX(44px); opacity: 1; }
+    }
+    @keyframes acTwk {
+      0%, 100% { opacity: 0.35; transform: scale(0.85); }
+      50% { opacity: 0.95; transform: scale(1.15); }
+    }
+    @keyframes acFlakeFall {
+      0% { transform: translate(0px, -20px) rotate(0deg); opacity: 0; }
+      14% { opacity: 0.62; }
+      76% { opacity: 0.34; }
+      100% { transform: translate(-65px, 980px) rotate(180deg); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ac-wave, .ac-twk, .ac-flake { animation: none !important; }
+    }
+  </style>
+  <rect width="1600" height="1000" fill="url(#acLightBg)"/>
+  <path class="ac-wave" filter="url(#acBlurL)" fill="url(#acAurL)"
+        d="M-60 92 C260 22, 540 128, 860 58 C1160 6, 1380 104, 1660 44 L1660 176 C1360 218, 1140 128, 840 180 C520 232, 240 134, -60 198 Z"/>
+  <g fill="#D99B38">
+    <path class="ac-twk" d="M124 74 L126 82 L134 84 L126 86 L124 94 L122 86 L114 84 L122 82 Z"/>
+    <path class="ac-twk" d="M1476 86 L1478 94 L1486 96 L1478 98 L1476 106 L1474 98 L1466 96 L1474 94 Z" style="animation-delay: -2s;"/>
+  </g>
+  <g opacity="0.34">
+    <path fill="#2C6B7C" d="M44 1000 L76 870 L108 1000 Z M94 1000 L120 904 L146 1000 Z M138 1000 L156 936 L174 1000 Z"/>
+    <path fill="#2C6B7C" d="M1432 1000 L1454 926 L1476 1000 Z M1468 1000 L1496 894 L1524 1000 Z M1510 1000 L1542 864 L1574 1000 Z"/>
+  </g>
+  <g class="ac-flake" style="animation-duration: 24s; animation-delay: -3s;"><use href="#acFlakeL" transform="translate(105, 0)"/></g>
+  <g class="ac-flake" style="animation-duration: 30s; animation-delay: -15s;"><use href="#acFlakeL" transform="translate(210, 0) scale(0.8)"/></g>
+  <g class="ac-flake" style="animation-duration: 26s; animation-delay: -8s;"><use href="#acFlakeL" transform="translate(1410, 0)"/></g>
+  <g class="ac-flake" style="animation-duration: 31s; animation-delay: -19s;"><use href="#acFlakeL" transform="translate(1515, 0) scale(0.85)"/></g>
+</svg>

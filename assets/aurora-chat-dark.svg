@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="acDarkBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#071224"/>
+      <stop offset="22%" stop-color="#0B1422"/>
+      <stop offset="80%" stop-color="#0B1422"/>
+      <stop offset="100%" stop-color="#07101E"/>
+    </linearGradient>
+    <linearGradient id="acAur1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#48E6B8" stop-opacity="0"/>
+      <stop offset="26%" stop-color="#48E6B8" stop-opacity="0.3"/>
+      <stop offset="62%" stop-color="#58C0F0" stop-opacity="0.24"/>
+      <stop offset="88%" stop-color="#9A82F5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#9A82F5" stop-opacity="0"/>
+    </linearGradient>
+    <g id="acFlakeD" stroke="#DCEFF8" stroke-width="1.1" stroke-linecap="round">
+      <line x1="0" y1="-6" x2="0" y2="6"/><line x1="-5.2" y1="-3" x2="5.2" y2="3"/><line x1="-5.2" y1="3" x2="5.2" y2="-3"/>
+    </g>
+    <filter id="acBlur" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+  <style>
+    .ac-wave { animation: acWave 22s ease-in-out infinite; }
+    .ac-twk { transform-box: fill-box; transform-origin: center; animation: acTwk 4s ease-in-out infinite; }
+    .ac-flake { animation: acFlakeFall linear infinite; }
+    @keyframes acWave {
+      0%, 100% { transform: translateX(-40px); opacity: 0.72; }
+      50% { transform: translateX(44px); opacity: 1; }
+    }
+    @keyframes acTwk {
+      0%, 100% { opacity: 0.35; transform: scale(0.85); }
+      50% { opacity: 1; transform: scale(1.18); }
+    }
+    @keyframes acFlakeFall {
+      0% { transform: translate(0px, -20px) rotate(0deg); opacity: 0; }
+      14% { opacity: 0.6; }
+      76% { opacity: 0.32; }
+      100% { transform: translate(-65px, 980px) rotate(180deg); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ac-wave, .ac-twk, .ac-flake { animation: none !important; }
+    }
+  </style>
+  <rect width="1600" height="1000" fill="url(#acDarkBg)"/>
+  <path class="ac-wave" filter="url(#acBlur)" fill="url(#acAur1)"
+        d="M-60 92 C260 22, 540 128, 860 58 C1160 6, 1380 104, 1660 44 L1660 176 C1360 218, 1140 128, 840 180 C520 232, 240 134, -60 198 Z"/>
+  <!-- 角落十字星辉 -->
+  <g fill="#FFF2BE">
+    <path class="ac-twk" d="M124 74 L126 82 L134 84 L126 86 L124 94 L122 86 L114 84 L122 82 Z"/>
+    <path class="ac-twk" d="M1476 86 L1478 94 L1486 96 L1478 98 L1476 106 L1474 98 L1466 96 L1474 94 Z" style="animation-delay: -2s;"/>
+  </g>
+  <!-- 底部两侧挂微灯小雪松 -->
+  <g opacity="0.62">
+    <path fill="#143242" d="M44 1000 L76 870 L108 1000 Z M94 1000 L120 904 L146 1000 Z M138 1000 L156 936 L174 1000 Z"/>
+    <circle class="ac-twk" cx="76" cy="868" r="3" fill="#FFE69A"/><circle class="ac-twk" cx="70" cy="924" r="2.2" fill="#E86E78" style="animation-delay: -1.4s;"/>
+    <circle class="ac-twk" cx="84" cy="954" r="2.2" fill="#7BF5D0" style="animation-delay: -2.6s;"/>
+    <path fill="#143242" d="M1432 1000 L1454 926 L1476 1000 Z M1468 1000 L1496 894 L1524 1000 Z M1510 1000 L1542 864 L1574 1000 Z"/>
+    <circle class="ac-twk" cx="1542" cy="862" r="3" fill="#FFE69A" style="animation-delay: -0.8s;"/>
+    <circle class="ac-twk" cx="1534" cy="922" r="2.2" fill="#E86E78" style="animation-delay: -2.2s;"/>
+  </g>
+  <!-- 两侧旋转冰晶雪花 -->
+  <g class="ac-flake" style="animation-duration: 24s; animation-delay: -3s;"><use href="#acFlakeD" transform="translate(105, 0)"/></g>
+  <g class="ac-flake" style="animation-duration: 30s; animation-delay: -15s;"><use href="#acFlakeD" transform="translate(210, 0) scale(0.8)"/></g>
+  <g class="ac-flake" style="animation-duration: 26s; animation-delay: -8s;"><use href="#acFlakeD" transform="translate(1410, 0)"/></g>
+  <g class="ac-flake" style="animation-duration: 31s; animation-delay: -19s;"><use href="#acFlakeD" transform="translate(1515, 0) scale(0.85)"/></g>
+</svg>

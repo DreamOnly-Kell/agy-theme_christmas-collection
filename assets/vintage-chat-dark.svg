@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="vcBgD" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#140D11"/>
+      <stop offset="18%" stop-color="#1A1416"/>
+      <stop offset="82%" stop-color="#1A1416"/>
+      <stop offset="100%" stop-color="#130C10"/>
+    </linearGradient>
+    <radialGradient id="vcBallD" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#F2858B"/>
+      <stop offset="52%" stop-color="#B03038"/>
+      <stop offset="100%" stop-color="#541218"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .vc-orn { transform-box: fill-box; transform-origin: top center; animation: vcRock 9s ease-in-out infinite; }
+    .vc-star { transform-box: fill-box; transform-origin: center; animation: vcTwk 4.4s ease-in-out infinite; }
+    .vc-snow { animation: vcSnow linear infinite; }
+    @keyframes vcRock {
+      0%, 100% { transform: rotate(-2deg); }
+      50% { transform: rotate(2deg); }
+    }
+    @keyframes vcTwk {
+      0%, 100% { opacity: 0.35; transform: scale(0.88); }
+      50% { opacity: 0.95; transform: scale(1.16); }
+    }
+    @keyframes vcSnow {
+      0% { transform: translate(0px, -20px); opacity: 0; }
+      16% { opacity: 0.56; }
+      78% { opacity: 0.3; }
+      100% { transform: translate(-52px, 980px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .vc-orn, .vc-star, .vc-snow { animation: none !important; }
+    }
+  </style>
+  <rect width="1600" height="1000" fill="url(#vcBgD)"/>
+  <g fill="none" stroke="#E5BC6E" opacity="0.42">
+    <path d="M32 118 L32 32 L118 32 M32 32 C62 32, 76 48, 60 64 C48 74, 34 62, 46 52" stroke-width="1.4"/>
+    <path d="M44 104 L44 44 L104 44" stroke-width="0.7" stroke-dasharray="5 4"/>
+    <path d="M1568 118 L1568 32 L1482 32 M1568 32 C1538 32, 1524 48, 1540 64 C1552 74, 1566 62, 1554 52" stroke-width="1.4"/>
+    <path d="M1556 104 L1556 44 L1496 44" stroke-width="0.7" stroke-dasharray="5 4"/>
+    <path d="M32 882 L32 968 L118 968 M32 968 C62 968, 76 952, 60 936" stroke-width="1.4"/>
+    <path d="M1568 882 L1568 968 L1482 968 M1568 968 C1538 968, 1524 952, 1540 936" stroke-width="1.4"/>
+  </g>
+  <g opacity="0.58">
+    <g class="vc-orn" transform="translate(152, 32)">
+      <line x1="0" y1="0" x2="0" y2="56" stroke="#E5BC6E" stroke-width="1.1"/>
+      <circle cx="0" cy="70" r="14" fill="url(#vcBallD)"/>
+      <path d="M-13 70 Q0 64 13 70" fill="none" stroke="#FFE6A3" stroke-width="1"/>
+    </g>
+    <g class="vc-orn" transform="translate(1448, 32)" style="animation-delay: -4s;">
+      <line x1="0" y1="0" x2="0" y2="62" stroke="#E5BC6E" stroke-width="1.1"/>
+      <circle cx="0" cy="76" r="14" fill="url(#vcBallD)"/>
+      <path d="M-13 76 Q0 70 13 76" fill="none" stroke="#FFE6A3" stroke-width="1"/>
+    </g>
+  </g>
+  <g fill="#F4CE7C">
+    <path class="vc-star" d="M220 76 L222 84 L230 86 L222 88 L220 96 L218 88 L210 86 L218 84 Z"/>
+    <path class="vc-star" d="M1380 82 L1382 90 L1390 92 L1382 94 L1380 102 L1378 94 L1370 92 L1378 90 Z" style="animation-delay: -2.2s;"/>
+  </g>
+  <g>
+    <circle class="vc-snow" cx="95" cy="0" r="2" fill="#EADFD2" style="animation-duration: 24s; animation-delay: -4s;"/>
+    <circle class="vc-snow" cx="205" cy="0" r="1.8" fill="#F4CE7C" style="animation-duration: 30s; animation-delay: -15s;"/>
+    <circle class="vc-snow" cx="1395" cy="0" r="2" fill="#EADFD2" style="animation-duration: 25s; animation-delay: -9s;"/>
+    <circle class="vc-snow" cx="1510" cy="0" r="1.8" fill="#F4CE7C" style="animation-duration: 31s; animation-delay: -20s;"/>
+  </g>
+</svg>

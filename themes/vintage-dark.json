@@ -1,0 +1,57 @@
+{
+  "id": "vintage-dark",
+  "label": "圣诞 · 复古绘本",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1A1416",
+    "foreground": "#F2EAE0",
+    "primary": "#DC7278",
+    "primaryForeground": "#1A0D0F",
+    "codeForeground": "#82C9A8",
+    "sidebar": "#140F11",
+    "sidebarStrong": "#0D090B",
+    "card": "#231B1E",
+    "cardStrong": "#2C2226",
+    "homeGlow": "#E3BC7330",
+    "border": "#D9A87E2C",
+    "borderStrong": "#D9A87E4E",
+    "cardBorder": "#D9A87E22",
+    "cardBorderStrong": "#D9A87E42",
+    "link": "#E5BF74",
+    "success": "#74BE9D",
+    "warning": "#E8BE70",
+    "error": "#EA7878"
+  },
+  "syntax": {
+    "comment": "#998884",
+    "punctuation": "#AD9C96",
+    "property": "#96D1B6",
+    "deleted": "#EA7878",
+    "inserted": "#74BE9D",
+    "tag": "#E07E84",
+    "constant": "#EAC075",
+    "number": "#EAC075",
+    "string": "#88CAA8",
+    "attrName": "#E6B874",
+    "builtin": "#A6B8E0",
+    "operator": "#BA9F98",
+    "variable": "#EFE6DD",
+    "attrValue": "#88CAA8",
+    "keyword": "#E27D83",
+    "function": "#82CCA9",
+    "className": "#B8B0E2",
+    "regex": "#EB96AD"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/vintage-home-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/vintage-chat-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}

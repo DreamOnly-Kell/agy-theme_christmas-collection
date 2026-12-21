@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- 温润北欧燕麦金光晨色 -->
+    <linearGradient id="nSkyL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E4D9C4"/>
+      <stop offset="30%" stop-color="#F1E9D8"/>
+      <stop offset="70%" stop-color="#F7F2E8"/>
+      <stop offset="100%" stop-color="#F7F2E8"/>
+    </linearGradient>
+    <linearGradient id="nHillFarL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#87A193" stop-opacity="0.52"/>
+      <stop offset="68%" stop-color="#C8D3CB" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F7F2E8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nHillNearL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A7362" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#A6BBB0" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#F7F2E8" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="nWarmL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE89E" stop-opacity="1"/>
+      <stop offset="38%" stop-color="#EA9F3C" stop-opacity="0.52"/>
+      <stop offset="72%" stop-color="#DF8E2E" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#DF8E2E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldBellL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0B8"/>
+      <stop offset="45%" stop-color="#D9A040"/>
+      <stop offset="100%" stop-color="#8A5A18"/>
+    </linearGradient>
+    <linearGradient id="brassL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8F6124"/>
+      <stop offset="48%" stop-color="#F2CC7B"/>
+      <stop offset="100%" stop-color="#7D521C"/>
+    </linearGradient>
+
+    <!-- 冬青浆果簇 -->
+    <g id="hollyClusterL">
+      <path d="M0 0 Q-14 -12 -26 -5 Q-16 6 0 0 Z" fill="#246148" stroke="#143D2D" stroke-width="0.6"/>
+      <path d="M0 0 Q14 -12 26 -5 Q16 6 0 0 Z" fill="#1C503B" stroke="#143D2D" stroke-width="0.6"/>
+      <path d="M0 0 Q-8 14 0 24 Q8 14 0 0 Z" fill="#2E7055" stroke="#143D2D" stroke-width="0.6"/>
+      <circle cx="-3.6" cy="1.2" r="3.8" fill="#B83230"/>
+      <circle cx="3.6" cy="1.2" r="3.8" fill="#CC3E3A"/>
+      <circle cx="0" cy="-3.4" r="3.8" fill="#A12624"/>
+      <circle cx="-4.6" cy="0" r="1.1" fill="#FFD6D4" opacity="0.88"/>
+      <circle cx="2.6" cy="0" r="1.1" fill="#FFD6D4" opacity="0.88"/>
+    </g>
+    <!-- 鳞纹松果 -->
+    <g id="pineconeL">
+      <ellipse cx="0" cy="0" rx="8" ry="12" fill="#7D4C2D" stroke="#4A2A16" stroke-width="0.9"/>
+      <path d="M-6 -4 Q0 -1 6 -4 M-7 1 Q0 4 7 1 M-5 6 Q0 9 5 6" fill="none" stroke="#C48F64" stroke-width="0.9"/>
+    </g>
+    <!-- 拐杖糖 -->
+    <g id="candyCaneL">
+      <path d="M0 24 L0 6 C0 -2, 10 -2, 10 6" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M0 24 L0 6 C0 -2, 10 -2, 10 6" fill="none" stroke="#C43836" stroke-width="4.5" stroke-dasharray="4 4" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <style>
+    .b-1 { animation: bulbBlink 3s ease-in-out infinite; }
+    .b-2 { animation: bulbBlink 3s ease-in-out infinite -1s; }
+    .b-3 { animation: bulbBlink 3s ease-in-out infinite -2s; }
+    .bell-swing { transform-box: fill-box; transform-origin: top center; animation: bellRock 6s ease-in-out infinite; }
+    .garland { transform-origin: 800px 0px; animation: garlandSway 10s ease-in-out infinite; }
+    .flame-a { transform-box: fill-box; transform-origin: center bottom; animation: flm 2.6s ease-in-out infinite; }
+    .flame-b { transform-box: fill-box; transform-origin: center bottom; animation: flm 3.1s ease-in-out infinite -1.2s; }
+    .steam { animation: steamRise 5s ease-out infinite; }
+    .bokeh { animation: bokehFloat 8s ease-in-out infinite; }
+    .snow { animation: snowFall linear infinite; }
+
+    @keyframes bulbBlink {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes bellRock {
+      0%, 100% { transform: rotate(-4deg); }
+      50% { transform: rotate(4deg); }
+    }
+    @keyframes garlandSway {
+      0%, 100% { transform: rotate(-0.3deg); }
+      50% { transform: rotate(0.3deg); }
+    }
+    @keyframes flm {
+      0%, 100% { transform: scaleY(0.95) rotate(-2deg); opacity: 0.9; }
+      50% { transform: scaleY(1.12) rotate(2.2deg); opacity: 1; }
+    }
+    @keyframes steamRise {
+      0% { transform: translateY(4px) scale(0.8); opacity: 0; }
+      25% { opacity: 0.62; }
+      100% { transform: translateY(-38px) scale(1.3); opacity: 0; }
+    }
+    @keyframes bokehFloat {
+      0%, 100% { transform: translateY(0px) scale(0.95); opacity: 0.22; }
+      50% { transform: translateY(-10px) scale(1.12); opacity: 0.52; }
+    }
+    @keyframes snowFall {
+      0% { transform: translate(0px, -20px); opacity: 0; }
+      14% { opacity: 0.94; }
+      74% { opacity: 0.52; }
+      100% { transform: translate(-66px, 560px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .b-1, .b-2, .b-3, .bell-swing, .garland, .flame-a, .flame-b, .steam, .bokeh, .snow { animation: none !important; }
+    }
+  </style>
+
+  <rect width="1600" height="900" fill="url(#nSkyL)"/>
+
+  <!-- 温暖漂浮金色 Bokeh 光斑 -->
+  <g fill="url(#nWarmL)">
+    <circle class="bokeh" cx="340" cy="210" r="34" style="animation-delay: -1s;"/>
+    <circle class="bokeh" cx="620" cy="180" r="24" style="animation-delay: -3.5s;"/>
+    <circle class="bokeh" cx="990" cy="195" r="28" style="animation-delay: -5.5s;"/>
+    <circle class="bokeh" cx="1280" cy="220" r="36" style="animation-delay: -2s;"/>
+  </g>
+
+  <!-- 窗外远山、冷杉林与淡雅北欧拱形木格窗棂 -->
+  <path fill="url(#nHillFarL)"
+        d="M-40 335 C160 212, 380 245, 620 308 C860 368, 1080 210, 1340 272 C1480 306, 1560 264, 1640 292 L1640 540 L-40 540 Z"/>
+  <path fill="url(#nHillNearL)"
+        d="M-40 416 C180 336, 420 368, 720 404 C1020 438, 1280 342, 1640 398 L1640 600 L-40 600 Z"/>
+
+  <!-- 窗外积雪冷杉林 -->
+  <g fill="#265947" opacity="0.72">
+    <path d="M180 424 L208 310 L236 424 Z M222 428 L246 344 L270 428 Z M264 424 L296 296 L328 424 Z"/>
+    <path d="M1265 424 L1295 304 L1325 424 Z M1312 428 L1340 338 L1368 428 Z M1358 424 L1392 292 L1426 424 Z"/>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.9">
+    <path d="M196 348 L220 348 M282 336 L310 336 M1282 344 L1308 344 M1378 332 L1406 332"/>
+  </g>
+
+  <!-- 顶部超丰盛北欧松枝冬青花环 + 丝绒大蝴蝶结 + 轻摆双金铃 + 三组流光灯串 -->
+  <g class="garland">
+    <!-- 双层丰满松枝主藤 -->
+    <path d="M-24 14 Q260 132 540 52 Q800 142 1060 52 Q1340 132 1624 14"
+          fill="none" stroke="#194435" stroke-width="22" stroke-linecap="round"/>
+    <path d="M-24 14 Q260 132 540 52 Q800 142 1060 52 Q1340 132 1624 14"
+          fill="none" stroke="#2D6E55" stroke-width="13" stroke-dasharray="16 7" stroke-linecap="round"/>
+    <path d="M-24 14 Q260 132 540 52 Q800 142 1060 52 Q1340 132 1624 14"
+          fill="none" stroke="#53967C" stroke-width="5" stroke-dasharray="8 14" stroke-linecap="round" opacity="0.72"/>
+    <!-- 细密松针垂须 -->
+    <g stroke="#225744" stroke-width="2.4" stroke-linecap="round" opacity="0.9">
+      <path d="M85 42 L76 66 M140 62 L134 88 M200 78 L192 106 M260 88 L260 116 M325 86 L332 114 M395 76 L404 102 M465 64 L476 88"/>
+      <path d="M615 70 L608 96 M680 84 L676 112 M742 94 L740 122 M858 94 L860 122 M920 84 L924 112 M985 70 L992 96"/>
+      <path d="M1135 64 L1124 88 M1205 76 L1196 102 M1275 86 L1268 114 M1340 88 L1340 116 M1400 78 L1408 106 M1460 62 L1466 88 M1515 42 L1524 66"/>
+    </g>
+
+    <!-- 挂饰：松果、拐杖糖、金色垂挂小星 -->
+    <path d="M260 88 L260 148 M540 54 L540 108 M1060 54 L1060 108 M1340 88 L1340 148"
+          stroke="#C99642" stroke-width="1.5" opacity="0.82"/>
+    <use href="#pineconeL" transform="translate(260, 154)"/>
+    <use href="#pineconeL" transform="translate(1340, 154)"/>
+    <use href="#candyCaneL" transform="translate(415, 76) rotate(18)"/>
+    <use href="#candyCaneL" transform="translate(1185, 76) rotate(-18)"/>
+    <path d="M540 100 L543 109 L552 110 L545 116 L547 125 L540 120 L533 125 L535 116 L528 110 L537 109 Z" fill="#E3A840" stroke="#996418" stroke-width="0.7"/>
+    <path d="M1060 100 L1063 109 L1072 110 L1065 116 L1067 125 L1060 120 L1053 125 L1055 116 L1048 110 L1057 109 Z" fill="#E3A840" stroke="#996418" stroke-width="0.7"/>
+
+    <!-- 五处饱满冬青浆果簇 -->
+    <use href="#hollyClusterL" transform="translate(260, 88) scale(1.2)"/>
+    <use href="#hollyClusterL" transform="translate(540, 52) scale(1.15)"/>
+    <use href="#hollyClusterL" transform="translate(1060, 52) scale(1.15)"/>
+    <use href="#hollyClusterL" transform="translate(1340, 88) scale(1.2)"/>
+
+    <!-- 正中核心装饰：丝绒酒红多层蝴蝶结 + 轻摆双金铃铛 -->
+    <g transform="translate(800, 96)">
+      <!-- 轻摆双金铃 -->
+      <g class="bell-swing">
+        <g transform="translate(-14, 14) rotate(16)">
+          <path d="M0 0 C-12 6, -14 22, -18 28 L18 28 C14 22, 12 6, 0 0 Z" fill="url(#goldBellL)" stroke="#7A4E14" stroke-width="0.9"/>
+          <ellipse cx="0" cy="28" rx="18" ry="4" fill="#9E6A1E"/>
+          <circle cx="0" cy="31" r="4" fill="#F6D585" stroke="#7A4E14" stroke-width="0.8"/>
+        </g>
+        <g transform="translate(14, 14) rotate(-16)">
+          <path d="M0 0 C-12 6, -14 22, -18 28 L18 28 C14 22, 12 6, 0 0 Z" fill="url(#goldBellL)" stroke="#7A4E14" stroke-width="0.9"/>
+          <ellipse cx="0" cy="28" rx="18" ry="4" fill="#9E6A1E"/>
+          <circle cx="0" cy="31" r="4" fill="#F6D585" stroke="#7A4E14" stroke-width="0.8"/>
+        </g>
+      </g>
+      <!-- 丝绒大蝴蝶结与飘带 -->
+      <path d="M-4 6 L-24 52 L-10 46 L-2 14 Z M4 6 L24 52 L10 46 L2 14 Z" fill="#9E2A2E" stroke="#631619" stroke-width="0.8"/>
+      <path d="M0 0 C-26 -24, -44 -4, -34 14 C-24 26, -8 12, 0 4 Z" fill="#B83539" stroke="#631619" stroke-width="0.9"/>
+      <path d="M0 0 C26 -24, 44 -4, 34 14 C24 26, 8 12, 0 4 Z" fill="#B83539" stroke="#631619" stroke-width="0.9"/>
+      <circle cx="0" cy="2" r="7.5" fill="#CF4448" stroke="#F6D585" stroke-width="1"/>
+    </g>
+
+    <!-- 三组交替流光璀璨灯串（18 盏暖灯） -->
+    <path d="M-24 24 Q260 150 540 66 Q800 158 1060 66 Q1340 150 1624 24"
+          fill="none" stroke="#B5853B" stroke-width="1.3" opacity="0.78"/>
+    <g class="b-1">
+      <circle cx="95" cy="56" r="20" fill="url(#nWarmL)"/><circle cx="95" cy="56" r="3.8" fill="#FFF6C4"/>
+      <circle cx="330" cy="96" r="20" fill="url(#nWarmL)"/><circle cx="330" cy="96" r="3.8" fill="#FFF6C4"/>
+      <circle cx="620" cy="86" r="22" fill="url(#nWarmL)"/><circle cx="620" cy="86" r="4" fill="#FFF6C4"/>
+      <circle cx="980" cy="86" r="22" fill="url(#nWarmL)"/><circle cx="980" cy="86" r="4" fill="#FFF6C4"/>
+      <circle cx="1270" cy="96" r="20" fill="url(#nWarmL)"/><circle cx="1270" cy="96" r="3.8" fill="#FFF6C4"/>
+      <circle cx="1505" cy="56" r="20" fill="url(#nWarmL)"/><circle cx="1505" cy="56" r="3.8" fill="#FFF6C4"/>
+    </g>
+    <g class="b-2">
+      <circle cx="185" cy="84" r="20" fill="url(#nWarmL)"/><circle cx="185" cy="84" r="3.8" fill="#FFE696"/>
+      <circle cx="460" cy="78" r="20" fill="url(#nWarmL)"/><circle cx="460" cy="78" r="3.8" fill="#FFE696"/>
+      <circle cx="715" cy="108" r="22" fill="url(#nWarmL)"/><circle cx="715" cy="108" r="4" fill="#FFE696"/>
+      <circle cx="885" cy="108" r="22" fill="url(#nWarmL)"/><circle cx="885" cy="108" r="4" fill="#FFE696"/>
+      <circle cx="1140" cy="78" r="20" fill="url(#nWarmL)"/><circle cx="1140" cy="78" r="3.8" fill="#FFE696"/>
+      <circle cx="1415" cy="84" r="20" fill="url(#nWarmL)"/><circle cx="1415" cy="84" r="3.8" fill="#FFE696"/>
+    </g>
+    <g class="b-3">
+      <circle cx="260" cy="100" r="20" fill="url(#nWarmL)"/><circle cx="260" cy="100" r="3.6" fill="#FFD678"/>
+      <circle cx="540" cy="68" r="20" fill="url(#nWarmL)"/><circle cx="540" cy="68" r="3.6" fill="#FFD678"/>
+      <circle cx="800" cy="116" r="22" fill="url(#nWarmL)"/><circle cx="800" cy="116" r="4" fill="#FFD678"/>
+      <circle cx="1060" cy="68" r="20" fill="url(#nWarmL)"/><circle cx="1060" cy="68" r="3.6" fill="#FFD678"/>
+      <circle cx="1340" cy="100" r="20" fill="url(#nWarmL)"/><circle cx="1340" cy="100" r="3.6" fill="#FFD678"/>
+    </g>
+  </g>
+
+  <!-- 左侧精致窗台静物：复古三头黄铜烛台 + 丝带礼盒 -->
+  <g transform="translate(88, 320)">
+    <!-- 底座与优雅弯臂 -->
+    <ellipse cx="52" cy="120" rx="34" ry="7" fill="url(#brassL)" stroke="#5E3D12" stroke-width="0.9"/>
+    <rect x="47" y="66" width="10" height="54" rx="3" fill="url(#brassL)"/>
+    <path d="M16 74 Q16 98 52 94 Q88 98 88 74" fill="none" stroke="url(#brassL)" stroke-width="5.5" stroke-linecap="round"/>
+    <!-- 三个烛托 -->
+    <rect x="6" y="70" width="20" height="5" rx="2" fill="url(#brassL)"/>
+    <rect x="42" y="54" width="20" height="5" rx="2" fill="url(#brassL)"/>
+    <rect x="78" y="70" width="20" height="5" rx="2" fill="url(#brassL)"/>
+    <!-- 三支高低错落暖蜡烛 -->
+    <rect x="10" y="32" width="12" height="38" rx="2" fill="#FFFBF2" stroke="#C9B99F" stroke-width="0.9"/>
+    <rect x="46" y="14" width="12" height="40" rx="2" fill="#BD3836" stroke="#7A1F1D" stroke-width="0.9"/>
+    <rect x="82" y="34" width="12" height="36" rx="2" fill="#FFFBF2" stroke="#C9B99F" stroke-width="0.9"/>
+    <!-- 三簇错峰摇曳暖火苗 -->
+    <g>
+      <circle class="flame-a" cx="16" cy="22" r="24" fill="url(#nWarmL)"/>
+      <path class="flame-a" d="M16 12 Q21 20 16 29 Q11 20 16 12 Z" fill="#FFA636"/>
+      <path class="flame-a" d="M16 17 Q18.5 21.5 16 27 Q13.5 21.5 16 17 Z" fill="#FFF6C4"/>
+
+      <circle class="flame-b" cx="52" cy="4" r="30" fill="url(#nWarmL)"/>
+      <path class="flame-b" d="M52 -8 Q58 2 52 12 Q46 2 52 -8 Z" fill="#FFA636"/>
+      <path class="flame-b" d="M52 -2 Q55 3.5 52 10 Q49 3.5 52 -2 Z" fill="#FFF6C4"/>
+
+      <circle class="flame-a" cx="88" cy="24" r="24" fill="url(#nWarmL)" style="animation-delay: -0.6s;"/>
+      <path class="flame-a" d="M88 14 Q93 22 88 31 Q83 22 88 14 Z" fill="#FFA636" style="animation-delay: -0.6s;"/>
+    </g>
+    <!-- 烛台旁小礼盒 -->
+    <rect x="98" y="96" width="32" height="24" rx="2" fill="#235F4B" stroke="#F4D388" stroke-width="0.9"/>
+    <line x1="114" y1="96" x2="114" y2="120" stroke="#F4D388" stroke-width="2.6"/>
+    <line x1="98" y1="108" x2="130" y2="108" stroke="#F4D388" stroke-width="2.6"/>
+  </g>
+
+  <!-- 右侧精致窗台静物：糖霜姜饼小屋 + 冒热气热可可杯 -->
+  <g transform="translate(1330, 336)">
+    <!-- 糖霜姜饼小屋 -->
+    <g>
+      <path d="M14 96 L14 44 L54 12 L94 44 L94 96 Z" fill="#9E6234" stroke="#633818" stroke-width="1.2"/>
+      <!-- 白色波浪糖霜厚屋顶与冰柱糖霜 -->
+      <path d="M4 48 L54 8 L104 48 L96 54 Q88 46 80 54 Q72 46 64 54 L54 18 L44 54 Q36 46 28 54 Q20 46 12 54 Z"
+            fill="#FFFDF8" stroke="#D9CCB8" stroke-width="1"/>
+      <!-- 暖光糖果拱门与糖果点缀 -->
+      <circle cx="54" cy="72" r="24" fill="url(#nWarmL)" opacity="0.55"/>
+      <path d="M42 96 L42 68 Q54 56 66 68 L66 96 Z" fill="#FFD97D" stroke="#FFFDF8" stroke-width="2"/>
+      <circle cx="54" cy="34" r="6" fill="#FFD97D" stroke="#FFFDF8" stroke-width="1.6"/>
+      <circle cx="28" cy="64" r="3.2" fill="#C93B3B"/><circle cx="80" cy="64" r="3.2" fill="#2B7A58"/>
+      <circle cx="28" cy="78" r="3.2" fill="#2B7A58"/><circle cx="80" cy="78" r="3.2" fill="#C93B3B"/>
+    </g>
+    <!-- 圣诞热红酒/热可可杯 + 肉桂棒 + 袅袅上升热气 -->
+    <g transform="translate(114, 58)">
+      <path class="steam" d="M12 -4 Q6 -16 14 -28" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+      <path class="steam" d="M22 -2 Q28 -14 20 -26" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" style="animation-delay: -2.4s;"/>
+      <!-- 肉桂棒 -->
+      <line x1="26" y1="6" x2="36" y2="-10" stroke="#7A4522" stroke-width="3.6" stroke-linecap="round"/>
+      <!-- 马克杯体与杯耳 -->
+      <path d="M36 10 C46 10, 46 30, 36 30" fill="none" stroke="#B83539" stroke-width="3.4"/>
+      <rect x="0" y="4" width="36" height="34" rx="5" fill="#B83539" stroke="#781E21" stroke-width="1"/>
+      <!-- 杯身金色雪花纹 -->
+      <path d="M18 14 L18 28 M12 17.5 L24 24.5 M12 24.5 L24 17.5" stroke="#F8D88E" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- 棉花糖奶盖 -->
+      <ellipse cx="18" cy="4" rx="17" ry="4" fill="#FFFDF8" stroke="#E0D4C0" stroke-width="0.8"/>
+    </g>
+  </g>
+
+  <!-- 双层大雪飘落 -->
+  <g fill="#FFFFFF">
+    <circle class="snow" cx="180" cy="10" r="3" style="animation-duration: 15s; animation-delay: -2s;"/>
+    <circle class="snow" cx="400" cy="10" r="2.3" style="animation-duration: 19s; animation-delay: -8s;"/>
+    <circle class="snow" cx="620" cy="10" r="3.2" style="animation-duration: 14s; animation-delay: -4s;"/>
+    <circle class="snow" cx="850" cy="10" r="2.2" style="animation-duration: 21s; animation-delay: -12s;"/>
+    <circle class="snow" cx="1070" cy="10" r="2.9" style="animation-duration: 17s; animation-delay: -7s;"/>
+    <circle class="snow" cx="1290" cy="10" r="2.5" style="animation-duration: 20s; animation-delay: -15s;"/>
+    <circle class="snow" cx="1480" cy="10" r="3" style="animation-duration: 16s; animation-delay: -3s;"/>
+  </g>
+</svg>

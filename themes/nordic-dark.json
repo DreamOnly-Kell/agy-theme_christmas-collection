@@ -1,0 +1,57 @@
+{
+  "id": "nordic-dark",
+  "label": "圣诞 · 北欧暖冬",
+  "mode": "dark",
+  "seeds": {
+    "background": "#141C18",
+    "foreground": "#EFEAE0",
+    "primary": "#6CB896",
+    "primaryForeground": "#0B1611",
+    "codeForeground": "#93D1B4",
+    "sidebar": "#0F1613",
+    "sidebarStrong": "#0A100D",
+    "card": "#1B2621",
+    "cardStrong": "#22302A",
+    "homeGlow": "#E2A95C2E",
+    "border": "#88BFA52C",
+    "borderStrong": "#88BFA54E",
+    "cardBorder": "#88BFA522",
+    "cardBorderStrong": "#88BFA542",
+    "link": "#E5AF67",
+    "success": "#74C49B",
+    "warning": "#E8B466",
+    "error": "#E37972"
+  },
+  "syntax": {
+    "comment": "#84968B",
+    "punctuation": "#97A89E",
+    "property": "#A4D6BE",
+    "deleted": "#E37972",
+    "inserted": "#74C49B",
+    "tag": "#7AC4A2",
+    "constant": "#EB9B84",
+    "number": "#EB9B84",
+    "string": "#9AD19A",
+    "attrName": "#E8BA74",
+    "builtin": "#A3B8D9",
+    "operator": "#9CB0A4",
+    "variable": "#E6EAE3",
+    "attrValue": "#9AD19A",
+    "keyword": "#73C29F",
+    "function": "#EAC07C",
+    "className": "#A7C4D6",
+    "regex": "#E395A4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/nordic-home-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/nordic-chat-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10253A"/>
+      <stop offset="55%" stop-color="#163C42"/>
+      <stop offset="100%" stop-color="#0E1D2D"/>
+    </linearGradient>
+    <linearGradient id="cAurora" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#56CFA8" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#56CFA8" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#87D6EB" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cRound">
+      <circle cx="64" cy="64" r="50"/>
+    </clipPath>
+  </defs>
+  <circle cx="64" cy="64" r="51" fill="url(#cBg)" stroke="#E5BC6E" stroke-width="2.6"/>
+  <g clip-path="url(#cRound)">
+    <!-- 极光弧带 -->
+    <path d="M12 44 Q42 24 72 38 T118 30 L118 52 Q84 62 56 48 T12 58 Z" fill="url(#cAurora)" opacity="0.65"/>
+    <!-- 积雪山坡 -->
+    <path d="M12 96 Q44 84 74 92 T118 88 L118 118 L12 118 Z" fill="#E9F2F7" opacity="0.92"/>
+    <!-- 精致冷杉圣诞树 -->
+    <path d="M64 38 L48 64 L56 64 L43 84 L53 84 L38 102 L90 102 L75 84 L85 84 L72 64 L80 64 Z" fill="#1F5B48" stroke="#0E3026" stroke-width="1"/>
+    <rect x="60" y="102" width="8" height="8" rx="1" fill="#5A3924"/>
+    <!-- 树顶金星 -->
+    <path d="M64 28 L66.2 34 L72.5 34.4 L67.6 38.2 L69.2 44 L64 40.6 L58.8 44 L60.4 38.2 L55.5 34.4 L61.8 34 Z" fill="#F6CA6E"/>
+    <!-- 树身暖灯与酒红彩球 -->
+    <circle cx="58" cy="58" r="2.2" fill="#FFE096"/>
+    <circle cx="70" cy="66" r="2.4" fill="#D4575C"/>
+    <circle cx="55" cy="76" r="2.4" fill="#D4575C"/>
+    <circle cx="72" cy="82" r="2.2" fill="#FFE096"/>
+    <circle cx="62" cy="90" r="2.4" fill="#FFE096"/>
+    <circle cx="76" cy="95" r="2.3" fill="#D4575C"/>
+    <circle cx="49" cy="94" r="2.1" fill="#FFE096"/>
+    <!-- 星雪 -->
+    <circle cx="30" cy="36" r="1.6" fill="#FFFFFF" opacity="0.85"/>
+    <circle cx="96" cy="46" r="1.8" fill="#FFFFFF" opacity="0.85"/>
+    <circle cx="88" cy="28" r="1.3" fill="#FFE8A8" opacity="0.9"/>
+  </g>
+</svg>

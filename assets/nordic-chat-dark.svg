@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="ncBgD" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F1813"/>
+      <stop offset="22%" stop-color="#141C18"/>
+      <stop offset="82%" stop-color="#141C18"/>
+      <stop offset="100%" stop-color="#0E1712"/>
+    </linearGradient>
+    <radialGradient id="ncLampD" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF0B0" stop-opacity="1"/>
+      <stop offset="46%" stop-color="#EB9F42" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#EB9F42" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .nc-a { animation: ncGlow 3.6s ease-in-out infinite; }
+    .nc-b { animation: ncGlow 3.6s ease-in-out infinite -1.8s; }
+    .nc-snow { animation: ncSnow linear infinite; }
+    @keyframes ncGlow {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes ncSnow {
+      0% { transform: translate(0px, -20px); opacity: 0; }
+      16% { opacity: 0.58; }
+      78% { opacity: 0.32; }
+      100% { transform: translate(-52px, 980px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .nc-a, .nc-b, .nc-snow { animation: none !important; }
+    }
+  </style>
+  <rect width="1600" height="1000" fill="url(#ncBgD)"/>
+  <g opacity="0.62">
+    <path d="M-15 36 Q95 96 225 64 Q285 52 330 82" fill="none" stroke="#31785D" stroke-width="8" stroke-linecap="round"/>
+    <path d="M120 74 L126 98 M175 72 L176 96 M245 64 L248 88 M72 64 L74 88" stroke="#479C7C" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="168" cy="70" r="4.2" fill="#E05A54"/><circle cx="176" cy="75" r="3.8" fill="#EC6B65"/><circle cx="170" cy="80" r="3.6" fill="#C94642"/>
+    <g class="nc-a"><circle cx="96" cy="78" r="26" fill="url(#ncLampD)"/><circle cx="96" cy="78" r="3.6" fill="#FFF8CE"/></g>
+    <g class="nc-b"><circle cx="256" cy="76" r="26" fill="url(#ncLampD)"/><circle cx="256" cy="76" r="3.6" fill="#FFE89E"/></g>
+
+    <path d="M1615 36 Q1505 96 1375 64 Q1315 52 1270 82" fill="none" stroke="#31785D" stroke-width="8" stroke-linecap="round"/>
+    <path d="M1480 74 L1474 98 M1425 72 L1424 96 M1355 64 L1352 88 M1528 64 L1526 88" stroke="#479C7C" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="1432" cy="70" r="4.2" fill="#E05A54"/><circle cx="1424" cy="75" r="3.8" fill="#EC6B65"/><circle cx="1430" cy="80" r="3.6" fill="#C94642"/>
+    <g class="nc-b"><circle cx="1504" cy="78" r="26" fill="url(#ncLampD)"/><circle cx="1504" cy="78" r="3.6" fill="#FFF8CE"/></g>
+    <g class="nc-a"><circle cx="1344" cy="76" r="26" fill="url(#ncLampD)"/><circle cx="1344" cy="76" r="3.6" fill="#FFE89E"/></g>
+  </g>
+  <g fill="#223D31" opacity="0.62">
+    <path d="M46 1000 L78 868 L110 1000 Z M96 1000 L122 910 L148 1000 Z"/>
+    <path d="M1452 1000 L1478 910 L1504 1000 Z M1494 1000 L1528 866 L1562 1000 Z"/>
+  </g>
+  <g fill="#E0EFE6">
+    <circle class="nc-snow" cx="110" cy="0" r="2" style="animation-duration: 24s; animation-delay: -4s;"/>
+    <circle class="nc-snow" cx="220" cy="0" r="1.7" style="animation-duration: 30s; animation-delay: -15s;"/>
+    <circle class="nc-snow" cx="1385" cy="0" r="2.1" style="animation-duration: 25s; animation-delay: -9s;"/>
+    <circle class="nc-snow" cx="1505" cy="0" r="1.8" style="animation-duration: 31s; animation-delay: -20s;"/>
+  </g>
+</svg>

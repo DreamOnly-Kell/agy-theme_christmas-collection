@@ -1,0 +1,18 @@
+{
+  "name": "christmas-collection",
+  "displayName": "圣诞雪夜合集 · Christmas",
+  "version": "1.0.0",
+  "description": "圣诞三风格合集主题插件：极光雪夜、北欧暖冬、复古绘本，每套风格均含浅色与深色双版配色及专属动态 SVG 壁纸，随时一键切换。",
+  "author": {
+    "name": "DreamOnly-Kell",
+    "url": "https://github.com/DreamOnly-Kell"
+  },
+  "homepage": "https://github.com/DreamOnly-Kell/agy-theme_christmas-collection",
+  "repository": "https://github.com/DreamOnly-Kell/agy-theme_christmas-collection",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "微调极光雪夜的极光颜色或飘雪速度",
+    "调整北欧暖冬或复古绘本的配色深浅",
+    "给圣诞合集再增加一套纯色无壁纸预设"
+  ]
+}
