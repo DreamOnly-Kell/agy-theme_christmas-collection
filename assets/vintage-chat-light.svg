@@ -46,16 +46,16 @@
   </g>
   <!-- 左右上角轻摆迷你复古彩球与星芒 -->
   <g opacity="0.54">
-    <g class="vc-orn" transform="translate(152, 32)">
+    <g transform="translate(152, 32)"><g class="vc-orn">
       <line x1="0" y1="0" x2="0" y2="56" stroke="#B58336" stroke-width="1.1"/>
       <circle cx="0" cy="70" r="14" fill="url(#vcBallL)"/>
       <path d="M-13 70 Q0 64 13 70" fill="none" stroke="#FCE6A8" stroke-width="1"/>
-    </g>
-    <g class="vc-orn" transform="translate(1448, 32)" style="animation-delay: -4s;">
+    </g></g>
+    <g transform="translate(1448, 32)"><g class="vc-orn" style="animation-delay: -4s;">
       <line x1="0" y1="0" x2="0" y2="62" stroke="#B58336" stroke-width="1.1"/>
       <circle cx="0" cy="76" r="14" fill="url(#vcBallL)"/>
       <path d="M-13 76 Q0 70 13 76" fill="none" stroke="#FCE6A8" stroke-width="1"/>
-    </g>
+    </g></g>
   </g>
   <g fill="#C98F36">
     <path class="vc-star" d="M220 76 L222 84 L230 86 L222 88 L220 96 L218 88 L210 86 L218 84 Z"/>

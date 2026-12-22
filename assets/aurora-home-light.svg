@@ -1,46 +1,81 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
   <defs>
-    <!-- 极地晨晓冰晶蓝天 -->
+    <!-- 重做极地晨雪天空：顶部更清朗深冰蓝，稳稳托起绚丽极光！ -->
     <linearGradient id="aSkyL" x1="0%" y1="0%" x2="8%" y2="100%">
-      <stop offset="0%" stop-color="#C0DFEC"/>
-      <stop offset="30%" stop-color="#D9EDF4"/>
-      <stop offset="68%" stop-color="#EDF4F8"/>
+      <stop offset="0%" stop-color="#87B7D4"/>
+      <stop offset="22%" stop-color="#B8D8E8"/>
+      <stop offset="48%" stop-color="#DFEEF6"/>
+      <stop offset="76%" stop-color="#EFF5F8"/>
       <stop offset="100%" stop-color="#EFF5F8"/>
     </linearGradient>
 
+    <!-- 饱满通透的三色晨光极光（opacity 0.58~0.72，清清楚楚不再隐身！） -->
     <linearGradient id="aurL1" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22B892" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#22B892" stop-opacity="0.42"/>
-      <stop offset="50%" stop-color="#309EC9" stop-opacity="0.34"/>
-      <stop offset="78%" stop-color="#7B72DE" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#7B72DE" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#17AE88" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#1EC49A" stop-opacity="0.68"/>
+      <stop offset="48%" stop-color="#2796C9" stop-opacity="0.58"/>
+      <stop offset="76%" stop-color="#7668DC" stop-opacity="0.5"/>
+      <stop offset="94%" stop-color="#C96AB8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#C96AB8" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="aurL2" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38CFA8" stop-opacity="0"/>
-      <stop offset="32%" stop-color="#48D6B4" stop-opacity="0.34"/>
-      <stop offset="66%" stop-color="#4CAAD6" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#4CAAD6" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#2CD2A8" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#40DEB6" stop-opacity="0.56"/>
+      <stop offset="64%" stop-color="#4AAEE0" stop-opacity="0.48"/>
+      <stop offset="90%" stop-color="#9A8CEB" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#9A8CEB" stop-opacity="0"/>
     </linearGradient>
 
+    <!-- 雪线受光立体雪山（山顶雪白、山腰冰蓝、山脚沉青，彻底告别灰一块！） -->
+    <linearGradient id="mGhostL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EEF7FC" stop-opacity="0.72"/>
+      <stop offset="35%" stop-color="#A6C8DC" stop-opacity="0.52"/>
+      <stop offset="80%" stop-color="#7CA3BD" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#EFF5F8" stop-opacity="0"/>
+    </linearGradient>
     <linearGradient id="mFarL" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#6B9EB8" stop-opacity="0.68"/>
-      <stop offset="68%" stop-color="#B6D5E3" stop-opacity="0.3"/>
+      <stop offset="0%" stop-color="#F5FBFE" stop-opacity="0.94"/>
+      <stop offset="28%" stop-color="#9BBED4" stop-opacity="0.78"/>
+      <stop offset="72%" stop-color="#6A93B0" stop-opacity="0.46"/>
       <stop offset="100%" stop-color="#EFF5F8" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="mMidL" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#45829F" stop-opacity="0.72"/>
-      <stop offset="68%" stop-color="#9AC1D4" stop-opacity="0.34"/>
+      <stop offset="0%" stop-color="#7CA8C2" stop-opacity="0.72"/>
+      <stop offset="56%" stop-color="#B0CFE0" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#EFF5F8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mShadeL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4F7D9C" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#6B96B3" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#EFF5F8" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="snowGroundL" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
-      <stop offset="48%" stop-color="#E4EFF6" stop-opacity="0.7"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="36%" stop-color="#E6F1F7" stop-opacity="0.74"/>
+      <stop offset="75%" stop-color="#EFF5F8" stop-opacity="0.3"/>
       <stop offset="100%" stop-color="#EFF5F8" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="iceLakeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A6CEDE" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#72C4BC" stop-opacity="0.38"/>
+      <stop offset="62%" stop-color="#7AB8DC" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#A6CEDE" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="valleyMistL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="54%" stop-color="#EBF5FA" stop-opacity="0.56"/>
+      <stop offset="100%" stop-color="#EFF5F8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- 暖木墙面渐变 + 暖窗光晕 -->
+    <linearGradient id="cabinWallL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#587C94"/>
+      <stop offset="100%" stop-color="#34566D"/>
+    </linearGradient>
     <radialGradient id="goldGlowL" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFDE82" stop-opacity="1"/>
-      <stop offset="42%" stop-color="#EA9F38" stop-opacity="0.46"/>
-      <stop offset="100%" stop-color="#EA9F38" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FFE696" stop-opacity="1"/>
+      <stop offset="42%" stop-color="#EB9F38" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#EB9F38" stop-opacity="0"/>
     </radialGradient>
 
     <g id="flakeL" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round">
@@ -50,17 +85,19 @@
       <path d="M-2 -5 L0 -3.5 L2 -5 M-2 5 L0 3.5 L2 5" fill="none" stroke-width="1"/>
     </g>
 
-    <filter id="aurBlurL" x="-20%" y="-30%" width="140%" height="160%">
-      <feGaussianBlur stdDeviation="16"/>
-    </filter>
-    <filter id="smokeBlurL" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="6"/>
-    </filter>
+    <filter id="aurBlurL" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="farBlurL" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="3.2"/></filter>
+    <filter id="midBlurL" x="-8%" y="-8%" width="116%" height="116%"><feGaussianBlur stdDeviation="1.6"/></filter>
+    <filter id="softGlowL" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="mistHeavyL" x="-18%" y="-25%" width="136%" height="150%"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="lakeReflL" x="-15%" y="-20%" width="130%" height="140%"><feGaussianBlur stdDeviation="8 3"/></filter>
   </defs>
 
   <style>
     .aur-a { animation: aurFlowA 18s ease-in-out infinite; }
     .aur-b { animation: aurFlowB 24s ease-in-out infinite; }
+    .mist-a { animation: mistDriftA 38s ease-in-out infinite; }
+    .mist-b { animation: mistDriftB 44s ease-in-out infinite; }
     .sleigh-fly { animation: sleighCross 28s linear infinite; }
     .light-1 { animation: lPulse 2.8s ease-in-out infinite; }
     .light-2 { animation: lPulse 2.8s ease-in-out infinite -0.95s; }
@@ -73,17 +110,25 @@
 
     @keyframes aurFlowA {
       0%, 100% { transform: translate(-20px, 0px) scaleY(0.96); opacity: 0.78; }
-      50% { transform: translate(48px, -12px) scaleY(1.16); opacity: 1; }
+      50% { transform: translate(48px, -10px) scaleY(1.14); opacity: 1; }
     }
     @keyframes aurFlowB {
-      0%, 100% { transform: translate(34px, 8px) scaleY(1.08); opacity: 0.68; }
-      50% { transform: translate(-44px, -10px) scaleY(0.94); opacity: 0.96; }
+      0%, 100% { transform: translate(34px, 6px) scaleY(1.06); opacity: 0.68; }
+      50% { transform: translate(-44px, -8px) scaleY(0.94); opacity: 0.96; }
+    }
+    @keyframes mistDriftA {
+      0%, 100% { transform: translateX(-48px); opacity: 0.72; }
+      50% { transform: translateX(52px); opacity: 0.98; }
+    }
+    @keyframes mistDriftB {
+      0%, 100% { transform: translateX(54px); opacity: 0.66; }
+      50% { transform: translateX(-50px); opacity: 0.95; }
     }
     @keyframes sleighCross {
-      0% { transform: translate(-260px, 56px) rotate(-4deg); opacity: 0; }
-      8% { opacity: 0.9; }
-      88% { opacity: 0.88; }
-      100% { transform: translate(1780px, -110px) rotate(-7deg); opacity: 0; }
+      0% { transform: translate(-260px, 46px) rotate(-4deg); opacity: 0; }
+      8% { opacity: 0.92; }
+      88% { opacity: 0.9; }
+      100% { transform: translate(1780px, -96px) rotate(-7deg); opacity: 0; }
     }
     @keyframes lPulse {
       0%, 100% { opacity: 0.48; }
@@ -99,24 +144,24 @@
     }
     @keyframes smokeUp {
       0% { transform: translate(0px, 0px) scale(0.65); opacity: 0; }
-      20% { opacity: 0.62; }
+      20% { opacity: 0.64; }
       80% { opacity: 0.24; }
-      100% { transform: translate(32px, -78px) scale(1.9); opacity: 0; }
+      100% { transform: translate(30px, -74px) scale(1.85); opacity: 0; }
     }
     @keyframes snowDrop {
       0% { transform: translate(0px, -24px); opacity: 0; }
       12% { opacity: 0.96; }
       74% { opacity: 0.56; }
-      100% { transform: translate(-84px, 580px); opacity: 0; }
+      100% { transform: translate(-84px, 520px); opacity: 0; }
     }
     @keyframes flakeSpinDrop {
       0% { transform: translate(0px, -28px) rotate(0deg); opacity: 0; }
       14% { opacity: 0.9; }
       72% { opacity: 0.52; }
-      100% { transform: translate(-110px, 560px) rotate(220deg); opacity: 0; }
+      100% { transform: translate(-110px, 500px) rotate(220deg); opacity: 0; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .aur-a, .aur-b, .sleigh-fly, .light-1, .light-2, .light-3, .star-spin, .star-glow, .smoke, .snow, .flake-fall {
+      .aur-a, .aur-b, .mist-a, .mist-b, .sleigh-fly, .light-1, .light-2, .light-3, .star-spin, .star-glow, .smoke, .snow, .flake-fall {
         animation: none !important;
       }
     }
@@ -124,18 +169,18 @@
 
   <rect width="1600" height="900" fill="url(#aSkyL)"/>
 
-  <!-- 极地晨光极光带 -->
+  <!-- 清晰绚丽的晨晓极光带 -->
   <g filter="url(#aurBlurL)">
     <path class="aur-a" fill="url(#aurL1)"
-          d="M-80 230 C160 95, 360 60, 610 135 C855 208, 1085 48, 1355 108 C1480 136, 1560 92, 1680 72 L1680 212 C1520 226, 1415 248, 1255 212 C1015 156, 820 290, 565 230 C325 174, 140 224, -80 310 Z"/>
+          d="M-80 185 C160 65, 360 36, 610 105 C855 174, 1085 28, 1355 82 C1480 108, 1560 68, 1680 50 L1680 178 C1520 192, 1415 212, 1255 178 C1015 124, 820 245, 565 190 C325 138, 140 182, -80 262 Z"/>
     <path class="aur-b" fill="url(#aurL2)"
-          d="M40 162 C275 78, 500 156, 765 98 C1010 44, 1235 148, 1545 58 L1545 156 C1235 232, 1005 140, 760 192 C505 246, 270 172, 40 248 Z"/>
+          d="M40 128 C275 54, 500 122, 765 72 C1010 24, 1235 118, 1545 38 L1545 128 C1235 198, 1005 114, 760 160 C505 208, 270 138, 40 208 Z"/>
   </g>
 
-  <!-- 飞越极光天际的圣诞老人驯鹿雪橇 -->
+  <!-- 飞越极光天际的圣诞老人雪橇 -->
   <g class="sleigh-fly">
     <path d="M-210 38 Q-120 28 -35 24" fill="none" stroke="#D99B38" stroke-width="2" stroke-dasharray="4 7" opacity="0.65"/>
-    <circle cx="-62" cy="25" r="2.2" fill="#E8A938"/><circle cx="-102" cy="30" r="1.8" fill="#22B892"/>
+    <circle cx="-62" cy="25" r="2.2" fill="#E8A938"/><circle cx="-102" cy="30" r="1.8" fill="#1EC49A"/>
     <circle cx="-142" cy="33" r="2" fill="#E8A938"/>
     <path d="M-36 28 Q-12 32 16 28 Q26 26 30 18" fill="none" stroke="#B87E24" stroke-width="2" stroke-linecap="round"/>
     <path d="M-32 12 C-30 22, -22 26, 8 26 L18 14 C10 18, -4 18, -12 10 L-22 6 Z" fill="#A62D38" stroke="#E0A53C" stroke-width="0.9"/>
@@ -151,124 +196,173 @@
     </g>
   </g>
 
-  <!-- 冰雪峰峦与雪坡 -->
-  <path fill="url(#mFarL)"
-        d="M-40 358 L145 210 L295 296 L485 180 L685 288 L885 194 L1095 294 L1320 174 L1510 278 L1640 245 L1640 520 L-40 520 Z"/>
-  <path fill="url(#mMidL)"
-        d="M-40 398 C120 332, 265 344, 420 382 C580 422, 745 344, 920 374 C1120 404, 1340 322, 1640 378 L1640 560 L-40 560 Z"/>
-  <path fill="url(#snowGroundL)"
-        d="M-20 420 C220 382, 490 432, 790 410 C1090 388, 1360 368, 1620 412 L1620 650 L-20 650 Z"/>
-  <path fill="none" stroke="#85B6CC" stroke-width="1.4" opacity="0.52"
-        d="M-20 420 C220 382, 490 432, 790 410 C1090 388, 1360 368, 1620 412"/>
+  <!-- 整体上移进入清晰区 -->
+  <g transform="translate(0, -96)">
+    <!-- 第一层：极远受光雪峰（虚化空气透视） -->
+    <path filter="url(#farBlurL)" fill="url(#mGhostL)"
+          d="M-40 340 L125 190 L290 278 L495 162 L695 268 L915 170 L1135 274 L1355 156 L1545 260 L1640 228 L1640 490 L-40 490 Z"/>
 
-  <!-- 左侧巨型精雕圣诞树与丰盛礼物堆 -->
-  <g transform="translate(265, 200)">
-    <ellipse cx="0" cy="230" rx="92" ry="14" fill="#7CA8BE" opacity="0.34"/>
-    <rect x="-11" y="202" width="22" height="28" rx="2" fill="#63402E"/>
-    <path d="M0 16 L-30 60 L-14 58 L-46 98 L-24 94 L-62 134 L-36 130 L-76 172 L-46 168 L-90 212 L90 212 L46 168 L76 172 L36 130 L62 134 L24 94 L46 98 L14 58 L30 60 Z"
-          fill="#186055" stroke="#0F423B" stroke-width="1.1"/>
-    <path fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" opacity="0.95"
-          d="M-28 59 Q-14 63 -4 56 M4 56 Q16 63 28 59 M-44 97 Q-22 101 -8 93 M8 93 Q24 101 44 97 M-58 133 Q-30 138 -12 129 M12 129 Q32 138 58 133 M-72 171 Q-38 176 -16 166 M16 166 Q40 176 72 171 M-84 210 Q-42 215 -18 205 M18 205 Q44 215 84 210"/>
-    <path fill="none" stroke="#E5AA3E" stroke-width="1.9" opacity="0.9"
-          d="M-20 56 Q4 68 26 56 M-34 90 Q0 108 38 90 M-50 126 Q4 146 52 126 M-64 164 Q0 186 66 162 M-78 200 Q4 218 80 198"/>
-    <g class="light-1">
-      <circle cx="-14" cy="58" r="3.4" fill="#FFD664"/><circle cx="18" cy="64" r="3" fill="#FFD664"/>
-      <circle cx="-28" cy="96" r="3.4" fill="#FFD664"/><circle cx="8" cy="100" r="3.8" fill="#FFD664"/>
-      <circle cx="38" cy="130" r="3.4" fill="#FFD664"/><circle cx="-24" cy="136" r="3.6" fill="#FFD664"/>
-      <circle cx="-48" cy="172" r="3.6" fill="#FFD664"/><circle cx="22" cy="174" r="3.4" fill="#FFD664"/>
-      <circle cx="-62" cy="204" r="3.6" fill="#FFD664"/><circle cx="44" cy="202" r="3.5" fill="#FFD664"/>
+    <!-- 第二层：立体雪线受光主雪山（雪白山顶 + 冰蓝山腰 + 阴影坡面） -->
+    <path filter="url(#farBlurL)" fill="url(#mFarL)"
+          d="M-40 368 L170 226 L340 302 L545 198 L740 295 L955 212 L1165 304 L1375 194 L1640 308 L1640 520 L-40 520 Z"/>
+    <!-- 背光面斜影（底部渐变融雾，拉出立体雪山又无生硬底边） -->
+    <g filter="url(#farBlurL)" fill="url(#mShadeL)">
+      <polygon points="170,226 250,356 355,346"/>
+      <polygon points="545,198 640,358 755,346"/>
+      <polygon points="955,212 1050,360 1180,348"/>
+      <polygon points="1375,194 1480,358 1600,344"/>
     </g>
-    <g class="light-2">
-      <circle cx="6" cy="48" r="3.2" fill="#46D6B0"/><circle cx="-12" cy="86" r="4.2" fill="#C93B46" stroke="#FFE08C" stroke-width="0.6"/>
-      <circle cx="26" cy="96" r="3.2" fill="#FFD664"/><circle cx="-42" cy="130" r="4.4" fill="#C93B46" stroke="#FFE08C" stroke-width="0.6"/>
-      <circle cx="12" cy="138" r="3.4" fill="#46D6B0"/><circle cx="52" cy="168" r="4.6" fill="#C93B46" stroke="#FFE08C" stroke-width="0.6"/>
-      <circle cx="-12" cy="176" r="3.4" fill="#FFD664"/><circle cx="14" cy="204" r="4.5" fill="#C93B46" stroke="#FFE08C" stroke-width="0.6"/>
-    </g>
-    <g class="light-3">
-      <circle cx="14" cy="80" r="3.8" fill="#E6A432"/><circle cx="-8" cy="116" r="3.8" fill="#E6A432"/>
-      <circle cx="-30" cy="160" r="4" fill="#E6A432"/><circle cx="-34" cy="202" r="4" fill="#E6A432"/>
-    </g>
-    <circle class="star-glow" cx="0" cy="10" r="28" fill="url(#goldGlowL)"/>
-    <g class="star-spin" transform="translate(0, 10)">
-      <path d="M0 -18 L3 -4 L17 0 L3 4 L0 18 L-3 4 L-17 0 L-3 -4 Z" fill="#E5A232"/>
-      <path d="M0 -12 L2 -2 L12 0 L2 2 L0 12 L-2 2 L-12 0 L-2 -2 Z" fill="#FFF8DC" transform="rotate(45)"/>
-    </g>
-    <!-- 礼盒堆 -->
-    <g transform="translate(0, 210)">
-      <rect x="-56" y="0" width="28" height="20" rx="2" fill="#BA363F" stroke="#F8D27A" stroke-width="0.9"/>
-      <line x1="-42" y1="0" x2="-42" y2="20" stroke="#F8D27A" stroke-width="2.4"/><line x1="-56" y1="10" x2="-28" y2="10" stroke="#F8D27A" stroke-width="2.4"/>
-      <rect x="-24" y="4" width="24" height="17" rx="2" fill="#23705E" stroke="#FFE49C" stroke-width="0.8"/>
-      <line x1="-12" y1="4" x2="-12" y2="21" stroke="#E05C66" stroke-width="2.2"/><line x1="-24" y1="12.5" x2="0" y2="12.5" stroke="#E05C66" stroke-width="2.2"/>
-      <rect x="14" y="1" width="30" height="20" rx="2" fill="#D99838" stroke="#FFF2C2" stroke-width="0.9"/>
-      <line x1="29" y1="1" x2="29" y2="21" stroke="#A62B35" stroke-width="2.4"/><line x1="14" y1="11" x2="44" y2="11" stroke="#A62B35" stroke-width="2.4"/>
-      <rect x="46" y="7" width="18" height="14" rx="1.5" fill="#3B689E" stroke="#FFE49C" stroke-width="0.8"/>
-      <line x1="55" y1="7" x2="55" y2="21" stroke="#FFE49C" stroke-width="1.8"/>
-    </g>
-  </g>
 
-  <!-- 大小双驯鹿 -->
-  <g transform="translate(650, 376)" fill="#224C63">
-    <path d="M-24 22 C-20 12, -4 10, 12 13 C20 14, 24 18, 22 26 L20 44 L16 44 L17 28 L8 28 L6 44 L2 44 L4 27 L-10 27 L-12 44 L-16 44 L-14 28 L-21 44 L-25 44 L-21 26 Z"/>
-    <path d="M-20 18 L-28 2 L-37 1 L-35 6 L-27 8 L-21 22 Z"/>
-    <path fill="none" stroke="#224C63" stroke-width="1.4" stroke-linecap="round"
-          d="M-29 2 C-31 -7, -26 -14, -20 -17 M-27 -7 L-34 -12 M-24 -12 L-23 -19 M-26 1 C-24 -6, -18 -11, -13 -13"/>
-    <g transform="translate(46, 16) scale(0.62) scale(-1, 1)">
+    <!-- 山谷流动白雾 -->
+    <g class="mist-a" filter="url(#mistHeavyL)">
+      <ellipse cx="420" cy="342" rx="430" ry="44" fill="url(#valleyMistL)"/>
+      <ellipse cx="1160" cy="332" rx="460" ry="48" fill="url(#valleyMistL)"/>
+    </g>
+
+    <!-- 中景冰蓝雪岭与虚化远林 -->
+    <path filter="url(#midBlurL)" fill="url(#mMidL)"
+          d="M-40 398 C120 338, 265 348, 420 384 C580 420, 745 352, 920 376 C1120 404, 1340 330, 1640 380 L1640 560 L-40 560 Z"/>
+    <g filter="url(#midBlurL)" fill="#3F748A" opacity="0.45">
+      <path d="M510 402 L524 354 L538 402 Z M534 405 L546 368 L558 405 Z M556 404 L570 356 L584 404 Z"/>
+      <path d="M895 398 L910 350 L925 398 Z M922 400 L934 366 L946 400 Z"/>
+    </g>
+
+    <!-- 洁白雪坡 + 极光冰湖倒影 -->
+    <path fill="url(#snowGroundL)"
+          d="M-20 418 C240 384, 510 428, 790 408 C1080 388, 1360 372, 1620 412 L1620 740 L-20 740 Z"/>
+    <ellipse cx="785" cy="452" rx="340" ry="30" fill="url(#iceLakeL)"/>
+    <g filter="url(#lakeReflL)" opacity="0.32">
+      <path class="aur-a" fill="url(#aurL1)"
+            d="M490 448 C610 434, 710 462, 830 444 C940 428, 1020 452, 1090 444 L1090 466 C990 474, 910 454, 815 466 C700 480, 600 458, 490 468 Z"/>
+    </g>
+    <path fill="none" stroke="#85B6CC" stroke-width="1.3" opacity="0.46"
+          d="M-20 418 C240 384, 510 428, 790 408 C1080 388, 1360 372, 1620 412"/>
+
+    <!-- 左侧巨型圣诞树（收进安全区 x=370，放大 ×1.12） -->
+    <g transform="translate(370, 422) scale(1.12) translate(0, -222)">
+      <ellipse cx="0" cy="230" rx="94" ry="14" fill="#7CA8BE" opacity="0.36"/>
+      <rect x="-11" y="202" width="22" height="28" rx="2" fill="#63402E"/>
+      <path d="M0 16 L-30 60 L-14 58 L-46 98 L-24 94 L-62 134 L-36 130 L-76 172 L-46 168 L-90 212 L90 212 L46 168 L76 172 L36 130 L62 134 L24 94 L46 98 L14 58 L30 60 Z"
+            fill="#186055" stroke="#0F423B" stroke-width="1.1"/>
+      <path fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" opacity="0.95"
+            d="M-28 59 Q-14 63 -4 56 M4 56 Q16 63 28 59 M-44 97 Q-22 101 -8 93 M8 93 Q24 101 44 97 M-58 133 Q-30 138 -12 129 M12 129 Q32 138 58 133 M-72 171 Q-38 176 -16 166 M16 166 Q40 176 72 171 M-84 210 Q-42 215 -18 205 M18 205 Q44 215 84 210"/>
+      <path fill="none" stroke="#E5AA3E" stroke-width="1.9" opacity="0.9"
+            d="M-20 56 Q4 68 26 56 M-34 90 Q0 108 38 90 M-50 126 Q4 146 52 126 M-64 164 Q0 186 66 162 M-78 200 Q4 218 80 198"/>
+      <g class="light-1">
+        <g filter="url(#softGlowL)" fill="#FFD664" opacity="0.55">
+          <circle cx="-14" cy="58" r="6"/><circle cx="8" cy="100" r="7"/><circle cx="-24" cy="136" r="7"/><circle cx="22" cy="174" r="7"/>
+        </g>
+        <circle cx="-14" cy="58" r="3.4" fill="#FFD664"/><circle cx="18" cy="64" r="3" fill="#FFD664"/>
+        <circle cx="-28" cy="96" r="3.4" fill="#FFD664"/><circle cx="8" cy="100" r="3.8" fill="#FFD664"/>
+        <circle cx="38" cy="130" r="3.4" fill="#FFD664"/><circle cx="-24" cy="136" r="3.6" fill="#FFD664"/>
+        <circle cx="-48" cy="172" r="3.6" fill="#FFD664"/><circle cx="22" cy="174" r="3.4" fill="#FFD664"/>
+        <circle cx="-62" cy="204" r="3.6" fill="#FFD664"/><circle cx="44" cy="202" r="3.5" fill="#FFD664"/>
+      </g>
+      <g class="light-2">
+        <circle cx="6" cy="48" r="3.2" fill="#46D6B0"/><circle cx="-12" cy="86" r="4.2" fill="#C93B46" stroke="#FFE08C" stroke-width="0.6"/>
+        <circle cx="26" cy="96" r="3.2" fill="#FFD664"/><circle cx="-42" cy="130" r="4.4" fill="#C93B46" stroke="#FFE08C" stroke-width="0.6"/>
+        <circle cx="12" cy="138" r="3.4" fill="#46D6B0"/><circle cx="52" cy="168" r="4.6" fill="#C93B46" stroke="#FFE08C" stroke-width="0.6"/>
+        <circle cx="-12" cy="176" r="3.4" fill="#FFD664"/><circle cx="14" cy="204" r="4.5" fill="#C93B46" stroke="#FFE08C" stroke-width="0.6"/>
+      </g>
+      <g class="light-3">
+        <circle cx="14" cy="80" r="3.8" fill="#E6A432"/><circle cx="-8" cy="116" r="3.8" fill="#E6A432"/>
+        <circle cx="-30" cy="160" r="4" fill="#E6A432"/><circle cx="-34" cy="202" r="4" fill="#E6A432"/>
+      </g>
+      <circle class="star-glow" cx="0" cy="10" r="28" fill="url(#goldGlowL)"/>
+      <g transform="translate(0, 10)"><g class="star-spin">
+        <path d="M0 -18 L3 -4 L17 0 L3 4 L0 18 L-3 4 L-17 0 L-3 -4 Z" fill="#E5A232"/>
+        <path d="M0 -12 L2 -2 L12 0 L2 2 L0 12 L-2 2 L-12 0 L-2 -2 Z" fill="#FFF8DC" transform="rotate(45)"/>
+      </g></g>
+      <g transform="translate(0, 210)">
+        <rect x="-56" y="0" width="28" height="20" rx="2" fill="#BA363F" stroke="#F8D27A" stroke-width="0.9"/>
+        <line x1="-42" y1="0" x2="-42" y2="20" stroke="#F8D27A" stroke-width="2.4"/><line x1="-56" y1="10" x2="-28" y2="10" stroke="#F8D27A" stroke-width="2.4"/>
+        <rect x="-24" y="4" width="24" height="17" rx="2" fill="#23705E" stroke="#FFE49C" stroke-width="0.8"/>
+        <line x1="-12" y1="4" x2="-12" y2="21" stroke="#E05C66" stroke-width="2.2"/><line x1="-24" y1="12.5" x2="0" y2="12.5" stroke="#E05C66" stroke-width="2.2"/>
+        <rect x="14" y="1" width="30" height="20" rx="2" fill="#D99838" stroke="#FFF2C2" stroke-width="0.9"/>
+        <line x1="29" y1="1" x2="29" y2="21" stroke="#A62B35" stroke-width="2.4"/><line x1="14" y1="11" x2="44" y2="11" stroke="#A62B35" stroke-width="2.4"/>
+        <rect x="46" y="7" width="18" height="14" rx="1.5" fill="#3B689E" stroke="#FFE49C" stroke-width="0.8"/>
+        <line x1="55" y1="7" x2="55" y2="21" stroke="#FFE49C" stroke-width="1.8"/>
+      </g>
+    </g>
+
+    <!-- 大小双驯鹿 -->
+    <g transform="translate(715, 376)" fill="#224C63">
       <path d="M-24 22 C-20 12, -4 10, 12 13 C20 14, 24 18, 22 26 L20 44 L16 44 L17 28 L8 28 L6 44 L2 44 L4 27 L-10 27 L-12 44 L-16 44 L-14 28 L-21 44 L-25 44 L-21 26 Z"/>
       <path d="M-20 18 L-28 2 L-37 1 L-35 6 L-27 8 L-21 22 Z"/>
-    </g>
-  </g>
-
-  <!-- 右侧拉普兰童话雪村 -->
-  <g transform="translate(1110, 308)">
-    <g transform="translate(-38, 42)">
-      <line x1="0" y1="12" x2="0" y2="66" stroke="#2B556B" stroke-width="2.2"/>
-      <path d="M-5 12 L5 12 L3 2 L-3 2 Z" fill="#FFD97A" stroke="#A66B1E" stroke-width="0.8"/>
-      <circle cx="0" cy="7" r="14" fill="url(#goldGlowL)" opacity="0.62"/>
-    </g>
-    <g transform="translate(214, -14)">
-      <path d="M0 116 L0 44 L26 0 L52 44 L52 116 Z" fill="#4C748C" stroke="#294D63" stroke-width="0.9"/>
-      <path d="M-4 46 L26 -2 L56 46" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
-      <circle cx="26" cy="56" r="7" fill="#FFF8E6" stroke="#C98E34" stroke-width="1.2"/>
-      <path d="M18 92 L18 76 Q26 68 34 76 L34 92 Z" fill="#F8C662"/>
-    </g>
-    <g>
-      <rect x="136" y="-8" width="16" height="32" fill="#5B8196" stroke="#36596E" stroke-width="0.9"/>
-      <g filter="url(#smokeBlurL)" fill="#FFFFFF">
-        <circle class="smoke" cx="144" cy="-12" r="9" style="animation-delay: 0s;"/>
-        <circle class="smoke" cx="146" cy="-14" r="11" style="animation-delay: -3.3s;"/>
-        <circle class="smoke" cx="142" cy="-13" r="10" style="animation-delay: -6.6s;"/>
+      <path fill="none" stroke="#224C63" stroke-width="1.4" stroke-linecap="round"
+            d="M-29 2 C-31 -7, -26 -14, -20 -17 M-27 -7 L-34 -12 M-24 -12 L-23 -19 M-26 1 C-24 -6, -18 -11, -13 -13"/>
+      <g transform="translate(46, 16) scale(0.62) scale(-1, 1)">
+        <path d="M-24 22 C-20 12, -4 10, 12 13 C20 14, 24 18, 22 26 L20 44 L16 44 L17 28 L8 28 L6 44 L2 44 L4 27 L-10 27 L-12 44 L-16 44 L-14 28 L-21 44 L-25 44 L-21 26 Z"/>
+        <path d="M-20 18 L-28 2 L-37 1 L-35 6 L-27 8 L-21 22 Z"/>
       </g>
-      <rect x="0" y="34" width="184" height="72" fill="#486E84" stroke="#26495E" stroke-width="1.1"/>
-      <path stroke="#35586E" stroke-width="0.9" opacity="0.7"
-            d="M1 46 L183 46 M1 58 L183 58 M1 70 L183 70 M1 82 L183 82 M1 94 L183 94"/>
-      <path d="M-18 40 L92 -20 L202 40 L192 48 L92 -8 L-8 48 Z" fill="#FFFFFF" stroke="#85B5CC" stroke-width="1.2"/>
-      <circle cx="92" cy="16" r="10" fill="#F8C662" stroke="#26495E" stroke-width="1.2"/>
-      <path stroke="#8A4E1A" stroke-width="0.9" d="M92 6 L92 26 M82 16 L102 16"/>
-      <circle cx="40" cy="68" r="28" fill="url(#goldGlowL)" opacity="0.5"/>
-      <rect x="18" y="48" width="44" height="36" rx="1.5" fill="#F8C662" stroke="#26495E" stroke-width="1.2"/>
-      <path d="M40 54 L31 74 L49 74 Z" fill="#1F634F" opacity="0.72"/>
-      <path stroke="#8A4E1A" stroke-width="1" d="M40 48 L40 84 M18 66 L62 66"/>
-      <rect x="122" y="48" width="44" height="36" rx="1.5" fill="#F2BA54" stroke="#26495E" stroke-width="1.2"/>
-      <path stroke="#8A4E1A" stroke-width="1" d="M144 48 L144 84 M122 66 L166 66"/>
-      <rect x="80" y="64" width="24" height="42" rx="1.2" fill="#634030" stroke="#26495E" stroke-width="0.9"/>
-      <circle cx="92" cy="77" r="6" fill="none" stroke="#277A62" stroke-width="2.4"/>
-      <circle cx="92" cy="83" r="1.8" fill="#C93B46"/>
+    </g>
+
+    <!-- 右侧拉普兰童话雪村（渐变立面、雪顶高光与檐下阴影、柔焦暖窗溢出光） -->
+    <g transform="translate(1135, 412) scale(1.14) translate(-115, -106)">
+      <g transform="translate(-38, 42)">
+        <line x1="0" y1="12" x2="0" y2="66" stroke="#2B556B" stroke-width="2.2"/>
+        <path d="M-5 12 L5 12 L3 2 L-3 2 Z" fill="#FFD97A" stroke="#A66B1E" stroke-width="0.8"/>
+        <circle filter="url(#softGlowL)" cx="0" cy="7" r="14" fill="#FFD470" opacity="0.62"/>
+      </g>
+      <g transform="translate(206, -14)">
+        <path d="M0 116 L0 44 L26 0 L52 44 L52 116 Z" fill="url(#cabinWallL)" stroke="#294D63" stroke-width="0.9"/>
+        <path d="M-4 46 L26 -2 L56 46" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="26" cy="56" r="7" fill="#FFF8E6" stroke="#C98E34" stroke-width="1.2"/>
+        <path filter="url(#softGlowL)" d="M16 94 L16 74 Q26 65 36 74 L36 94 Z" fill="#FFB84D" opacity="0.5"/>
+        <path d="M18 92 L18 76 Q26 68 34 76 L34 92 Z" fill="#F8C662"/>
+      </g>
+      <g>
+        <rect x="136" y="-8" width="16" height="32" fill="#5B8196" stroke="#36596E" stroke-width="0.9"/>
+        <g filter="url(#softGlowL)" fill="#FFFFFF">
+          <circle class="smoke" cx="144" cy="-12" r="9" style="animation-delay: 0s;"/>
+          <circle class="smoke" cx="146" cy="-14" r="11" style="animation-delay: -3.3s;"/>
+          <circle class="smoke" cx="142" cy="-13" r="10" style="animation-delay: -6.6s;"/>
+        </g>
+        <!-- 渐变木屋墙面 + 屋檐投影阴影 -->
+        <rect x="0" y="34" width="184" height="72" fill="url(#cabinWallL)" stroke="#26495E" stroke-width="1.1"/>
+        <path d="M0 44 L92 -4 L184 44 L184 52 L92 4 L0 52 Z" fill="#1E3A4D" opacity="0.34"/>
+        <path stroke="#294A60" stroke-width="0.9" opacity="0.58"
+              d="M1 48 L183 48 M1 60 L183 60 M1 72 L183 72 M1 84 L183 84 M1 96 L183 96"/>
+        <!-- 厚雪屋顶 + 受光纯白顶线 -->
+        <path d="M-18 40 L92 -20 L202 40 L192 48 L92 -8 L-8 48 Z" fill="#FFFFFF" stroke="#85B5CC" stroke-width="1.2"/>
+        <path d="M-16 39 L92 -19 L200 39" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+        <circle cx="92" cy="16" r="10" fill="#F8C662" stroke="#26495E" stroke-width="1.2"/>
+        <path stroke="#8A4E1A" stroke-width="0.9" d="M92 6 L92 26 M82 16 L102 16"/>
+        <!-- 柔焦暖窗光晕 -->
+        <g filter="url(#softGlowL)" opacity="0.52">
+          <rect x="14" y="44" width="52" height="44" rx="4" fill="#FFA93A"/>
+          <rect x="118" y="44" width="52" height="44" rx="4" fill="#FFA93A"/>
+        </g>
+        <rect x="18" y="48" width="44" height="36" rx="1.5" fill="#F8C662" stroke="#26495E" stroke-width="1.2"/>
+        <path d="M40 54 L31 74 L49 74 Z" fill="#1F634F" opacity="0.72"/>
+        <path stroke="#8A4E1A" stroke-width="1" d="M40 48 L40 84 M18 66 L62 66"/>
+        <rect x="122" y="48" width="44" height="36" rx="1.5" fill="#F2BA54" stroke="#26495E" stroke-width="1.2"/>
+        <path stroke="#8A4E1A" stroke-width="1" d="M144 48 L144 84 M122 66 L166 66"/>
+        <rect x="80" y="64" width="24" height="42" rx="1.2" fill="#634030" stroke="#26495E" stroke-width="0.9"/>
+        <circle cx="92" cy="77" r="6" fill="none" stroke="#277A62" stroke-width="2.4"/>
+        <circle cx="92" cy="83" r="1.8" fill="#C93B46"/>
+      </g>
+    </g>
+
+    <!-- 近景流动轻雾 -->
+    <g class="mist-b" filter="url(#mistHeavyL)">
+      <ellipse cx="320" cy="452" rx="380" ry="38" fill="url(#valleyMistL)"/>
+      <ellipse cx="1240" cy="444" rx="400" ry="40" fill="url(#valleyMistL)"/>
     </g>
   </g>
 
-  <!-- 细雪与旋转冰晶雪花 -->
+  <!-- 飘雪与旋转冰晶雪花 -->
   <g fill="#FFFFFF">
-    <circle class="snow" cx="120" cy="10" r="2.8" style="animation-duration: 14s; animation-delay: -1s;"/>
-    <circle class="snow" cx="310" cy="10" r="2.2" style="animation-duration: 18s; animation-delay: -7s;"/>
-    <circle class="snow" cx="510" cy="10" r="3" style="animation-duration: 13s; animation-delay: -4s;"/>
-    <circle class="snow" cx="700" cy="10" r="2.1" style="animation-duration: 19s; animation-delay: -11s;"/>
-    <circle class="snow" cx="900" cy="10" r="2.7" style="animation-duration: 15s; animation-delay: -6s;"/>
-    <circle class="snow" cx="1090" cy="10" r="2.4" style="animation-duration: 20s; animation-delay: -14s;"/>
-    <circle class="snow" cx="1280" cy="10" r="2.9" style="animation-duration: 16s; animation-delay: -3s;"/>
-    <circle class="snow" cx="1470" cy="10" r="2.5" style="animation-duration: 17s; animation-delay: -9s;"/>
-    <g class="flake-fall" style="animation-duration: 21s; animation-delay: -3s;"><use href="#flakeL" transform="translate(220, 0) scale(1.1)"/></g>
-    <g class="flake-fall" style="animation-duration: 24s; animation-delay: -12s;"><use href="#flakeL" transform="translate(610, 0) scale(0.95)"/></g>
-    <g class="flake-fall" style="animation-duration: 19s; animation-delay: -7s;"><use href="#flakeL" transform="translate(960, 0) scale(1.15)"/></g>
-    <g class="flake-fall" style="animation-duration: 23s; animation-delay: -16s;"><use href="#flakeL" transform="translate(1360, 0) scale(1)"/></g>
+    <circle class="snow" cx="220" cy="10" r="2.8" style="animation-duration: 14s; animation-delay: -1s;"/>
+    <circle class="snow" cx="410" cy="10" r="2.2" style="animation-duration: 18s; animation-delay: -7s;"/>
+    <circle class="snow" cx="610" cy="10" r="3" style="animation-duration: 13s; animation-delay: -4s;"/>
+    <circle class="snow" cx="800" cy="10" r="2.1" style="animation-duration: 19s; animation-delay: -11s;"/>
+    <circle class="snow" cx="990" cy="10" r="2.7" style="animation-duration: 15s; animation-delay: -6s;"/>
+    <circle class="snow" cx="1180" cy="10" r="2.4" style="animation-duration: 20s; animation-delay: -14s;"/>
+    <circle class="snow" cx="1360" cy="10" r="2.9" style="animation-duration: 16s; animation-delay: -3s;"/>
+    <g class="flake-fall" style="animation-duration: 21s; animation-delay: -3s;"><use href="#flakeL" transform="translate(310, 0) scale(1.1)"/></g>
+    <g class="flake-fall" style="animation-duration: 24s; animation-delay: -12s;"><use href="#flakeL" transform="translate(680, 0) scale(0.95)"/></g>
+    <g class="flake-fall" style="animation-duration: 19s; animation-delay: -7s;"><use href="#flakeL" transform="translate(980, 0) scale(1.15)"/></g>
+    <g class="flake-fall" style="animation-duration: 23s; animation-delay: -16s;"><use href="#flakeL" transform="translate(1280, 0) scale(1)"/></g>
   </g>
 </svg>

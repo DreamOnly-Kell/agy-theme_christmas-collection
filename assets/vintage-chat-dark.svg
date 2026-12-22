@@ -44,16 +44,16 @@
     <path d="M1568 882 L1568 968 L1482 968 M1568 968 C1538 968, 1524 952, 1540 936" stroke-width="1.4"/>
   </g>
   <g opacity="0.58">
-    <g class="vc-orn" transform="translate(152, 32)">
+    <g transform="translate(152, 32)"><g class="vc-orn">
       <line x1="0" y1="0" x2="0" y2="56" stroke="#E5BC6E" stroke-width="1.1"/>
       <circle cx="0" cy="70" r="14" fill="url(#vcBallD)"/>
       <path d="M-13 70 Q0 64 13 70" fill="none" stroke="#FFE6A3" stroke-width="1"/>
-    </g>
-    <g class="vc-orn" transform="translate(1448, 32)" style="animation-delay: -4s;">
+    </g></g>
+    <g transform="translate(1448, 32)"><g class="vc-orn" style="animation-delay: -4s;">
       <line x1="0" y1="0" x2="0" y2="62" stroke="#E5BC6E" stroke-width="1.1"/>
       <circle cx="0" cy="76" r="14" fill="url(#vcBallD)"/>
       <path d="M-13 76 Q0 70 13 76" fill="none" stroke="#FFE6A3" stroke-width="1"/>
-    </g>
+    </g></g>
   </g>
   <g fill="#F4CE7C">
     <path class="vc-star" d="M220 76 L222 84 L230 86 L222 88 L220 96 L218 88 L210 86 L218 84 Z"/>
